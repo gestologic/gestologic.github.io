@@ -1,34 +1,14 @@
-# Web Content
+# Web de Gestologic
 
-Gestologic by Juan Agustin Coutinho
+Gestologic, por Juan Agustín Coutinho. <https://www.gestologic.com.ar>
 
-gestologic.com.ar
+El contenido se publica bajo CC BY-NC-ND 4.0: <https://creativecommons.org/licenses/by-nc-nd/4.0/>. No alcanza a los
+recursos de terceros que siguen, que conservan su propia licencia.
 
-Licensed under CC BY-NC-ND 4.0
+## Créditos
 
-To view a copy of this license, visit <http://creativecommons.org/licenses/by-nc-nd/4.0/>
-
-## Credits
-
-## Web Design
-
-Escape Velocity by HTML5 UP
-
-html5up.net | @ajlkn
-
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-
-### Inherited Credits
-
-#### Demo Images
-
-Felicia Simion (ineedchemicalx.deviantart.com)
-
-#### Icons
-
-Font Awesome (fontawesome.io)
-
-#### Other
-
-jQuery (jquery.com)
-Responsive Tools (github.com/ajlkn/responsive-tools)
+- **Tipografía**: Noto Sans, de The Noto Project Authors. SIL Open Font License 1.1, en `fonts/OFL.txt`. Es el
+  subconjunto latino que distribuye Google Fonts, sin cambios.
+- **Íconos**: Material Icons, de Google, y `list` y `account` de Material Design Icons, de Pictogrammers. Apache 2.0, en
+  `licenses/material-icons-LICENSE.txt`. Se cambiaron sus atributos para incluirlos en las páginas; el dibujo es el
+  original.

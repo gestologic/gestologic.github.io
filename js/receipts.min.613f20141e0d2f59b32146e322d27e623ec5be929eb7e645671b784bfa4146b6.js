@@ -1,0 +1,1 @@
+(()=>{const e=document.querySelector(".receipts-all"),t=document.querySelectorAll(".receipt > input");e.hidden=!1,e.addEventListener("click",e=>{const n=e.target.closest("button");if(!n)return;const s=n.value==="ticket";t.forEach((e,t)=>setTimeout(()=>{e.checked=s},t*70))})})()

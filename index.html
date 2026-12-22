@@ -1,645 +1,458 @@
-<!DOCTYPE html>
-<!--
-	Escape Velocity by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-  <head>
-    <title>Gestologic</title>
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestologic: software de gestión de ventas para comercios físicos</title>
+<meta name="description" content="Ventas, stock y cobros. Promociones que se calculan solas y una pantalla para su cliente. ¡Y mucho más! Gestologic 2 está en camino.">
+<link rel="canonical" href="https://www.gestologic.com.ar/">
+<meta property="og:title" content="Gestologic: software de gestión de ventas para comercios físicos">
+<meta property="og:description" content="Ventas, stock y cobros. Promociones que se calculan solas y una pantalla para su cliente. ¡Y mucho más! Gestologic 2 está en camino.">
+<meta property="og:url" content="https://www.gestologic.com.ar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Gestologic">
+<meta property="og:image" content="https://www.gestologic.com.ar/images/HImagotype-Social-Networks.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gestologic: software de gestión de ventas para comercios físicos">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="preload" href="/fonts/noto-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.min.db64c821fdfb2a572663337300f53a8123030d9cf407a211f7aa1c8c22e23022.css" integrity="sha256-22TIIf37KlcmYzNzAPU6gSMDDZz0B6IR96ocjCLiMCI=">
+<script defer src="/js/analytics.min.73a50bc2f601053eb902db0e3e0cf0736931f914a0bba90cf1ef5bcae88e37b3.js" integrity="sha256-c6ULwvYBBT65AtsOPgzwc2kx&#43;RSgu6kM8e9byuiON7M=" data-ids="G-LFRT91L6NT"></script>
 
-    <!-- Metadatos para vista previa en redes sociales -->
-    <meta property="og:title" content="Gestologic" />
-    <meta property="og:description" content="Se viene Gestologic 2.0: una versión totalmente renovada del software de gestión de ventas" />
-    <meta property="og:url" content="gestologic.com.ar" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gestologic.com.ar/images/HImagotype-Social-Networks.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="stylesheet" href="assets/css/modern.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=1.2" />
+</head>
+<body>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFRT91L6NT"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
+<script src="/js/intro.min.10791d336a3443ef6f3ab50c575454adf9b02989b40922c43e66a19616f26510.js" integrity="sha256-EHkdM2o0Q&#43;9vOrUMV1RUrfmwKYm0CSLEPmahlhbyZRA=" data-wordmark="/images/wordmark_hu_cdf5cc0e1b6d8bb5.webp"></script>
 
-      gtag("config", "G-LFRT91L6NT");
-    </script>
-  </head>
+<a class="skip-link" href="#main">Ir al contenido</a>
+<header class="site-header wrap">
+  <a class="site-logo" href="#"><img src="/images/logo_hu_cade80a66c41feae.webp" width="336" height="54" alt="Gestologic, inicio"></a>
+  <nav class="site-nav" id="nav" popover aria-label="Principal">
+    <a href="/features.html">Funciones</a>
+    <a href="/subscriptions.html">Precios</a>
+    <a href="/support.html">Soporte</a>
+    <a href="#contact">Contacto</a>
+  </nav>
+  <a class="button button-main header-download" href="/download.html" data-event="interes_descarga"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>Descargar</a>
+  <button class="button menu-button" type="button" popovertarget="nav"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>Menú</button>
+</header>
 
-  <body class="homepage is-preload">
-    <div id="page-wrapper">
-      <!-- Header -->
-      <section id="header" class="wrapper">
-        <!-- Logo -->
-        <div id="logo">
-          <p class="image centered">
-            <img src="images/main-logo.png" alt="Logo Gestologic" height="250" />
-          </p>
-          <p>Software de gestión de ventas</p>
-          <p class="tagline-v2">Próximamente versión mejorada 2.0</p>
-          <br />
-          <img src="images/windows-svgrepo-com-light.png" alt="Imagen 1" width="50" height="50" />
-          <img src="images/linux-svgrepo-com-light.png" alt="Imagen 2" width="50" height="50" />
-        </div>
+<main id="main">
 
-        <!-- Nav -->
-        <nav id="nav">
-          <ul>
-            <li><a class="button style1" href="download.html">Descargar</a></li>
-            <li><a href="https://www.youtube.com/@Gestologic/videos">Tutoriales</a></li>
-            <li><a href="subscriptions.html">Precios</a></li>
-            <li><a href="index.html#contact">Contacto</a></li>
-            <li><a href="support.html">Soporte Técnico</a></li>
-            <li>
-              <a>Motivación</a>
-              <ul>
-                <li><a href="mission.html">Razón de Ser</a></li>
-                <li><a href="values.html">Filosofía</a></li>
-                <li><a href="vision.html">Compromiso</a></li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
-      </section>
-
-      <!-- Intro -->
-      <section id="intro" class="wrapper style1">
-        <div class="title">¿Gestologic?</div>
-        <div class="container">
-          <p class="style1">Es la alternativa a otros programas costosos y complicados</p>
-          <p class="style2">Para registrar ventas existe <span style="color: #fbb200">gestologic</span>,<br />para todo lo demás, existe lo de más</p>
-        </div>
-      </section>
-
-      <!-- Anuncio de la versión 2.0 -->
-      <section id="v2-anuncio" class="wrapper style3">
-        <div class="title">Próximamente</div>
-        <div class="container">
-          <p class="style1">Luego del éxito de la primera versión de Gestologic, usada día a día por comerciantes reales, quedaron identificadas todas las mejoras necesarias</p>
-
-          <!-- La versión 1 en acción -->
-          <img class="image-responsive-maxheight400" src="images/menu-items-demo_v2.gif" alt="Gestologic 1 en funcionamiento" />
-
-          <p class="style2"><span style="color: #fbb200">Gestologic 2.0</span><br />será una versión totalmente renovada, construída sobre las bases y las grandes bondades de la primera</p>
-          <div class="ig-card">
-            <div class="ig-avatar"><img src="images/ig-avatar.jpg" alt="" /></div>
-            <div class="ig-body">
-              <strong class="ig-handle">@gestologic</strong>
-              <span class="ig-meta">Canal oficial de novedades.</span>
-              <a class="ig-follow icon fa-brands fa-instagram" href="https://www.instagram.com/gestologic">Seguir</a>
-            </div>
-          </div>
-          <p class="style3">O <a href="index.html#contact"><strong>dejá tu email</strong></a> y recibí el aviso apenas esté disponible</p>
-        </div>
-      </section>
-
-      <!-- Main -->
-      <section id="main" class="wrapper style2">
-        <div class="title">Los logros de la versión 1</div>
-        <div class="container">
-          <!-- Features -->
-          <section id="features">
-            <header class="style1">
-              <h2>Todo esto ya lo resolvía Gestologic en manos de comerciantes reales</h2>
-              <p>Registro ágil de venta en pocos clicks. Nada de esto se pierde en la versión 2.0</p>
-            </header>
-            <div class="feature-list">
-              <div class="row">
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <a href="#highlights">
-                      <h3 class="icon fa-light fa-file-circle-check image centered">
-                        Factura electrónica (Argentina)
-                        <img src="images/logo_afip.png" alt="" height="50" />
-                      </h3>
-                    </a>
-                    <p>Puede integrar su cuenta de AFIP con Gestologic y podrá facturar sin necesidad de ingresar al sitio web de AFIP para emitir sus facturas.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section class="image centered">
-                    <h3 class="icon fa-light fa-qrcode">
-                      Integración con Mercado Pago
-                      <img src="images/mercadopago-rectangle.png" alt="" height="50" />
-                    </h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/T8wIA5kjWi0?si=dx0nEP7BuHszXbZ5"
-                        title="Integración con Mercado Pago"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>Generá fácilmente QR interoperable y/o links de pago de cada venta. Luego podrá sincronizar los pagos automáticamente.</p>
-                    <a href="images/Logo_Marco_QR.png" class="image featured"><img src="images/Logo_Marco_QR.png" alt="" height="250" /></a>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section class="image centered">
-                    <h3 class="icon fa-light fa-envelope-open-text">Correo electrónico por SMTP</h3>
-                    <img src="images/email-mail-svgrepo-com.svg" alt="" height="50" />
-                    <br />
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/kyXwGSOU2G0?si=IKSbJl6xNKxop78E"
-                        title="Correo electrónico por SMTP"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/sGSTbD0Wrz8?si=6HpJifwYZ4yOiMiz"
-                        title="Correo electrónico por SMTP"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>
-                      Podrá usar su propia casilla de correo electrónico para enviar los comprobantes. <br />
-                      Los proveedores de correo electrónico más conocidos como Google o Microsoft ofrecen gratuitamente la posibilidad de enviar correos electrónicos mediante SMTP, el cual podrá
-                      configurar fácilmente desde Gestologic para que con un sólo click pueda enviar los comprobantes a sus clientes por correo electrónico. Este método de envío de comprobantes es
-                      gratuito y el volumen de uso disponible depende de su proveedor de correo electrónico.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section class="image centered">
-                    <h3 class="icon fa-light fa-triangle-exclamation">Detección visual de anomalías en las ventas</h3>
-                    <p>
-                      Sabemos que lo importante es controlar lo que se vende y brindar un buen servicio.<br />
-                      Es por ello que en la sección de ventas del programa, podrás controlar, de un vistazo, el estado de tus ventas.
-                    </p>
-                    <a href="images/sell-colors-demo.png" class="image featured"><img src="images/sell-colors-demo.png" alt="" height="140" /></a>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <a href="#highlights">
-                      <h3 class="icon fa-light fa-receipt">Comprobantes en PDF sin límites</h3>
-                    </a>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/m-Lo2ep0OvM?si=VxTuhufGzmc8EJKf"
-                        title="Comprobantes en PDF"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>
-                      Podrá emitir comprobantes de venta, de recibo de dinero y de entrega de mercadería. Con éstos tres simples instrumentos sume seriedad y confiabilidad a su negocio entregándoselos
-                      a sus clientes o enviándoselos en formato digital. Será gratis y no tendrá límites de emisión.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-database">Base de datos en su computadora</h3>
-                    <p>
-                      Su base de datos será privada y estará segura y resguardada en el disco duro de su computadora. Le pertenecerá 100% a usted y no estará almacenada en Internet. Los límites de
-                      almacenamiento dependerán de la computadora con la que cuente.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-lock">Seguridad con base de datos encriptada</h3>
-                    <p>El archivo de base de datos local que tendrá en su computadora estará fuertemente encriptado y sólo podrá accederse a través de Gestologic y con sus credenciales.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-file-import image centered">
-                      Carga masiva del inventario por planilla Excel .xlsx ó .csv
-                      <div class="inline">
-                        <img src="images/Microsoft_Office_Excel.png" alt="" height="50" />
-                        <img src="images/csv_file.png" alt="" height="50" />
-                      </div>
-                    </h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/p25qrsfJROg?si=7XTi39TQvLFTHBUH"
-                        title="Carga masiva del inventario"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>Podrá cargar el inventario masivamente con una simple planilla de Excel.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-file-export image centered">
-                      Exportación de sus datos en planillas .csv
-                      <img src="images/csv_file.png" alt="" height="50" />
-                    </h3>
-                    <p>Sus datos nunca quedarán cautivos. Podrá exportarlos cuando quiera y las veces que quiera.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-wifi">Poca dependencia con Internet. Funcionamiento híbrido entre online y offline</h3>
-                    <p>
-                      Los únicos momentos en los que necesitará Internet serán al ingresar a su cuenta, al emitir facturas electrónicas (comunicación con AFIP) e interactuar con MercadoPago. Durante
-                      su jornada laboral, podrá operar en el programa normalmente aunque tenga una conexión a Internet inestable.
-                      <br /><strong> ¡Nunca más pierda una venta por quedarse sin Internet! </strong>
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-boxes-stacked">Control de inventario</h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/PKznfYAasGU?si=rcN8t7qsUD9_FM_Y"
-                        title="Control de inventario"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>
-                      Gestologic le permitirá llevar un control minucioso de su stock de mercadería, pudiendo organizarla por:
-                      <li>sucursales</li>
-                      <li>proveedores</li>
-                      <li>categorías</li>
-                      <li>marcas</li>
-                      <li>etiquetas</li>
-                      <br />
-                      Cada venta concretada irá reduciendo las cantidades en existencia.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-users">Gestión de su equipo de negocio</h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/o_i_euGl0Wc?si=fxOhQsKZrebalbNG"
-                        title="Gestión de su equipo de negocio"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>Existen 3 tipos de usuarios en relación a una base de datos en Gestologic:</p>
-                    <ul>
-                      <li>
-                        <a>Administrador</a>: Es el usuario que creó la base de datos. Es el único que tendrá los máximos privilegios de acceso. Gestionará qué otros usuarios de Gestologic tendrán
-                        acceso a la base de datos.
-                      </li>
-                      <li>
-                        <a>Socio/s</a>: El Administrador designará qué usuarios de Gestologic serán sus socios. Este tipo de usuarios estarán apenas un escalón por debajo del Administrador en cuanto a
-                        privilegios sobre la base de datos.
-                      </li>
-                      <li>
-                        <a>Vendedor/es</a>: El usuario Administrador podrá agregarlos y serán los de menor privilegio de acceso. Sólo podrán realizar ventas y generar registros, pero no podrán
-                        editarlos ni borrarlos.
-                      </li>
-                    </ul>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-user-secret">Auditorías</h3>
-                    <p>
-                      Los usuarios administradores, tendrán acceso a una sección exclusiva donde podrán ver un histórico de todas las modificaciones que se realicen sobre la base de datos que haya
-                      creado. Sólo los administradores podrán ver esta información. Cada evento de auditoría registrará qué y quién modificó algo en la base de datos.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-percent">Actualización versátil de precios de mercadería</h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/8-tks9rj3ZQ?si=rYqp_ZoZZpUhPt3B"
-                        title="Actualización versátil de precios de mercadería"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>
-                      Sólo los usuarios administradores podrán actualizar los costos de la mercadería de manera masiva o individual de una manera sencilla. Tendrá un registro histórico de todos los
-                      ajustes de costos individuales o masivos que haya realizado.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-magnifying-glass-dollar">Ajustes de precios controlados</h3>
-                    <p>
-                      Los administradores podrán configurar porcentajes máximos de ajustes de precios para cada vendedor que tengan a su cargo en Gestologic. Durante una venta, el vendedor podrá
-                      ajustar los valores de cada artículo vendido como así también realizar un descuento o recargo sobre el precio total de la venta, siempre que esté dentro de los márgenes
-                      habilitados por el usuario administrador.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-globe">Multiusuario con acceso remoto</h3>
-                    <div class="video-container-small">
-                      <iframe
-                        class="custom-iframe"
-                        src="https://www.youtube.com/embed/2lKACK4awxM?si=dubZHzk_kgHX2LpB"
-                        title="Multiusuario con acceso desde red local"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope"
-                        allowfullscreen
-                      >
-                      </iframe>
-                    </div>
-                    <p>
-                      Si tiene una red de computadoras conectadas a un mismo "router" (módem de internet), por cable o por wifi, podrá interconectar sus computadoras y trabajar sobre una misma base de
-                      datos en tiempo real.
-                    </p>
-                  </section>
-                </div>
-              </div>
-            </div>
-            <p class="section-closing"><strong>Todo esto ya funcionaba.</strong> La versión 2.0 partirá de esta base</p>
-          </section>
-        </div>
-      </section>
-
-      <!-- Próximamente -->
-      <section class="wrapper style3">
-        <div class="title">La versión 2.0</div>
-        <div class="container">
-          <img class="image-responsive-maxheight400" src="images/gestologic-2-escritorio-wide.jpg" alt="Gestologic 2.0" />
-
-          <section id="features-v2">
-            <header class="style1">
-              <h2>En qué se está trabajando</h2>
-              <p>Construída sobre las bases de la primera versión, con todo lo aprendido en el camino</p>
-            </header>
-            <div class="feature-list">
-              <div class="row">
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <a href="#triangulo">
-                      <h3 class="icon fa-light fa-gift">Gestión de Ofertas, Cupones y Puntos de Cliente</h3>
-                    </a>
-                    <p>
-                      Lo más novedoso de la versión 2.0. Un módulo nativo para que tus clientes vuelvan una y otra vez. Será la base del
-                      <a href="#triangulo"><strong>Triángulo de Retención de Clientes</strong></a>.
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-barcode">Flujo de caja dinámico con escáner de código de barras</h3>
-                    <p>Operá "cual supermercado": pasás el producto por el escáner y listo. Pensado para agilizar la línea de cajas y que nadie espere de más.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-tags">Productos con soporte multi-código</h3>
-                    <p>Un mismo producto podrá tener varios códigos asociados, tal como llega de distintos proveedores o presentaciones.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-print">Soporte nativo para impresoras térmicas</h3>
-                    <p>Impresión de tickets directamente desde Gestologic, sin drivers raros ni configuraciones de terceros.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-users-gear">Gestión de empleados mejorada</h3>
-                    <p>Una división de roles y permisos mucho más fina, para que cada persona de tu equipo acceda exactamente a lo que necesita.</p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-medium">
-                  <section>
-                    <h3 class="icon fa-light fa-images">Inventario con imágenes</h3>
-                    <p>Cada producto podrá tener su foto, para identificarlo de un vistazo durante la venta y en el control de stock.</p>
-                  </section>
-                </div>
-              </div>
-            </div>
-            <p class="section-closing"><strong>Y mucho más…</strong> Esto será apenas una parte de lo que traerá la versión 2.0</p>
-          </section>
-        </div>
-      </section>
-
-      <!-- Triángulo de Retención -->
-      <section id="triangulo" class="wrapper style2">
-        <div class="title">Lo que se viene</div>
-        <div class="container">
-          <header class="style1">
-            <h2>El Triángulo de Retención de Clientes</h2>
-            <p>La punta del iceberg de lo que traerá Gestologic 2.0</p>
-          </header>
-
-          <img class="image-responsive-maxheight700" src="images/triangulo-retencion-clientes.jpg" alt="Triángulo de retención de clientes: ofertas, cupones y puntos" />
-
-          <br />
-
-          <p>
-            La <strong>oferta</strong> es lo que llama la atención de alguien que todavía no te conoce: da un motivo para entrar por primera vez.
-          </p>
-          <p>
-            El <strong>cupón</strong> se entrega en una compra y se usa en la siguiente: deja algo pendiente, una razón concreta para volver.
-          </p>
-          <p>
-            Los <strong>puntos</strong> se acumulan con el tiempo. Cuanto más puntos y beneficios tenga un cliente, menos querrá irse a otro lado.
-          </p>
-          <p>Los tres se potencian entre sí, y por eso estarán integrados en Gestologic 2.0.</p>
-          <p><em>Se trata de una funcionalidad exclusiva de la versión 2.0, todavía no disponible en la versión actual.</em></p>
-        </div>
-      </section>
-
-      <!-- Highlights -->
-      <section id="highlights" class="wrapper style3">
-        <div class="title">Comprobantes Generados</div>
-        <div class="container">
-          <div class="row aln-center">
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Presupuestos</h3>
-                <a href="images/presupuesto-modelo.jpg" class="image featured"><img src="images/presupuesto-modelo.jpg" alt="" /></a>
-                <p>Podrá generarlos con las aclaraciones al pie que considere necesarias.</p>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Venta con Pendientes</h3>
-                <a href="images/venta-modelo-v2.jpg" class="image featured"><img src="images/venta-modelo-v2.jpg" alt="" /></a>
-                <p>Si al registrar una venta, no registra el pago total y/o la entrega de toda la mercadería, el comprobante mostrará lo pendiente.</p>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Entrega</h3>
-                <a href="images/entrega-modelo.jpg" href="#" class="image featured"><img src="images/entrega-modelo.jpg" alt="" /></a>
-                <p>Podrá generar uno o varios comprobantes de entrega de mercadería asociados a una venta. Cada entrega podrá tener sus aclaraciones al pie.</p>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Recibo</h3>
-                <a href="images/recibo-modelo.jpg" class="image featured"><img src="images/recibo-modelo.jpg" alt="" /></a>
-                <p>Podrá generar uno o varios comprobantes de recibo de dinero asociados a una venta. Cada pago podrá tener sus aclaraciones al pie.</p>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Factura Electrónica (A)</h3>
-                <a href="images/venta-registrada-modelo-v4.jpg" class="image featured"><img src="images/venta-registrada-modelo-v4.jpg" alt="" /></a>
-                <p>Cuando concrete una venta, tendrá la posibilidad de emitir factura electrónica directamente desde Gestologic.</p>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Factura Electrónica (B)</h3>
-                <a href="images/venta-registrada-modelo-v4-B.jpg" class="image featured"><img src="images/venta-registrada-modelo-v4-B.jpg" alt="" /></a>
-              </section>
-            </div>
-            <div class="col-4 col-12-medium">
-              <section class="highlight">
-                <h3>Factura Electrónica (C)</h3>
-                <a href="images/venta-registrada-modelo-v4-C.jpg" class="image featured"><img src="images/venta-registrada-modelo-v4-C.jpg" alt="" /></a>
-              </section>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Footer -->
-      <section id="footer" class="wrapper">
-        <div class="title">Video Tutoriales</div>
-
-        <a href="https://youtube.com/@Gestologic?feature=shared" class="image centered">
-          <img class="image-responsive-maxheight50" src="images/yt_logo_rgb_dark.png" alt="Logo Youtube" />
-        </a>
-
-        <div class="container">
-          <header class="style1">
-            <h2>¿Todavía tiene dudas?</h2>
-            <p>
-              Suscríbase al 👉<a href="https://youtube.com/@Gestologic?feature=shared"> canal de YouTube de Gestologic</a>👈 y verá lo fácil que es comenzar a usarlo.<br />
-              En poco tiempo usted mismo podrá configurarlo por primera vez. <br />
-              Hay videos explicativos para que conozca cada rincón de Gestologic.<br />
-            </p>
-          </header>
-
-          <header class="style1">
-            <h2>Tu opinión ayuda a construir la versión 2.0</h2>
-            <p>
-              Contá qué es lo que más te molesta de tu software de gestión actual y dejá tu email:<br />
-              vas a recibir el aviso apenas la nueva versión esté disponible.
-            </p>
-          </header>
-
-          <div id="contact" class="form-container">
-            <!-- Contact Form -->
-            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfYDdosuvVFoPJVFAmx4fHCQVdbOqxVEy85-iFs0dodsHPR3g/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0"
-              >Cargando…
-            </iframe>
-          </div>
-
-          <br />
-          <br />
-
-          <div class="row">
-            <!-- Contact -->
-            <section class="feature-list">
-              <div class="row">
-                <div class="col-6 col-12-small">
-                  <section>
-                    <h3 class="icon solid fa-comment">Social</h3>
-                    <p><a class="icon fa-brands fa-instagram"></a> <a href="https://www.instagram.com/gestologic">Instagram</a> <br /></p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-small">
-                  <section>
-                    <h3 class="icon solid fa-envelope">Contacto</h3>
-                    <p>
-                      <a href="mailto:cou@gestologic.com.ar">cou@gestologic.com.ar</a>
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-small">
-                  <section>
-                    <h3 class="icon fa-light fa-location-dot">Ubicación</h3>
-                    <p>
-                      <a href="https://maps.app.goo.gl/JX9zz64xWkwhqu7QA">Córdoba, Argentina</a>
-                    </p>
-                  </section>
-                </div>
-                <div class="col-6 col-12-small">
-                  <section>
-                    <h3 class="icon fa-light fa-person-digging">Autor</h3>
-                    <p><a class="icon fa-regular fa-address-card"></a> <a href="about-me/index.html">Agustin Coutinho</a> <br /></p>
-                  </section>
-                </div>
-              </div>
-            </section>
-          </div>
-          <div id="copyright">
-            <ul>
-              <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
-                <a property="dct:title" rel="cc:attributionURL" href="https://gestologic.com.ar/">Gestologic</a> ©
-                <a href="https://www.linkedin.com/in/ing-juan-agustin-coutinho-1529ab133">Juan Agustin Coutinho</a>
-              </p>
-              <p>
-                <a href="privacy-policy.html">Política de Privacidad</a><br />
-                <a href="legal-notice.html">Aviso Legal</a><br />
-                <a href="terms-and-conditions.html">Términos y Condiciones</a>
-              </p>
-              <p>Design: <a href="http://html5up.net">HTML5 UP</a></p>
-            </ul>
-          </div>
-        </div>
-      </section>
+<section class="hero">
+  <div class="hero-text wrap">
+    <h1><span>Para organizar sus ventas, existe <img src="/images/wordmark_hu_a14484f725ac3b56.webp" width="900" height="173" alt="Gestologic"></span> <span>Para todo lo demás, existe <em>lo de más</em></span></h1>
+    <p class="hero-what">Software de gestión de ventas para comercios físicos</p>
+    <p class="lead">La alternativa a otros programas costosos y complicados.</p>
+    <p class="lead hero-gains">Ventas, stock y cobros. Promociones que se calculan solas y una pantalla para su cliente. ¡Y mucho más! Todo en un único programa.</p>
+    <div class="actions">
+      <a class="button button-main" href="#aviso"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>Recibir un aviso cuando salga Gestologic 2</a>
     </div>
+  </div>
+  <div class="hero-panel"><div class="ticket-panel">
+  <p class="ticket-caption">Así podría verse un ticket de su negocio con Gestologic</p>
+  <div class="printer"><button class="printer-button" type="button" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>Volver a imprimir</button><span class="printer-light"></span></div>
+<div class="printed"><div class="printer-slot"><div class="ticket"><img src="/images/receipts/sale-ticket_hu_2838bcfa96c141aa.webp" width="656" height="1110" alt="Ticket de Almacén Doña Yerba con logo, datos del comercio, cliente, puntos, dos productos, oferta y cupón. Total final $14.760,00. Recibido $14.760,00."></div></div></div>
 
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.dropotron.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
-  </body>
+  <p class="ticket-caption ticket-closing">Este ticket es sólo la punta del iceberg de lo que ofrece Gestologic</p>
+</div>
+</div>
+</section>
+<section class="section section-dark" data-section="funciones">
+  <div class="wrap benefits-grid">
+    <div class="stack">
+      <h2>Cierre el día sabiendo cuánto vendió, qué le queda y quién le debe</h2>
+      <p class="lead">Con Gestologic va a poder:</p>
+      <ul class="benefits">
+        <li>Cobrar rápido, con el lector de código de barras</li>
+        <li>Saber qué mercadería le queda</li>
+        <li>Armar sus promociones una sola vez</li>
+        <li>Facturar ante ARCA (ex AFIP) desde la misma venta</li>
+        <li>Recibir pagos en partes sin perder la cuenta</li>
+        <li>Delegar el mostrador con tranquilidad</li>
+      </ul>
+      <div class="much-more">
+        <h3>¡Y mucho más!</h3>
+        <p class="lead">Combos, precios mayoristas, talles y colores, vencimientos, facturación masiva, reportes para su contador, compras a proveedores, control de caja y cuenta corriente.</p>
+      </div>
+    </div>
+    <figure class="benefits-figure">
+      <a class="capture" href="/images/program/sales_hu_c5b784e5d9b308fc.webp"><div class="monitor"><picture><source media="(max-width: 600px)" srcset="/images/program/sales-mobile_hu_7ce351bb31d1d5d5.webp" width="760" height="629"><img src="/images/program/sales_hu_c5b784e5d9b308fc.webp" width="2720" height="1402" alt="Listado de ventas del día, con el monto de cada una y colores para el cobro y la entrega" loading="lazy"></picture><span class="zoom"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/><path d="M12 10h-2v2H9v-2H7V9h2V7h1v2h2v1z"/></svg>Ampliar imagen</span></div></a>
+    </figure>
+  </div>
+</section>
+<section class="section section-soft" data-section="pantalla_del_cliente">
+  <div class="wrap scene-block">
+    <div class="stack">
+      <h2>Ofrezca comodidad a sus clientes con una pantalla auxiliar exclusiva para ellos</h2>
+      <p class="lead">Mientras usted atiende en su pantalla, su cliente ve en la pantalla auxiliar cada producto, cada descuento y el total en letras grandes. Si paga con QR, lo escanea desde su lugar.</p>
+    </div>
+    <div class="scene-player" role="group" aria-label="Una venta, paso a paso" data-length="18.8" data-pace="1.4">
+  <div class="player" hidden>
+  <button type="button" class="chapter" value="cart" data-start="0" data-still="5.5">Venta</button>
+  <button type="button" class="chapter" value="payment" data-start="5.8" data-still="7.5">Cobro</button>
+  <button type="button" class="chapter" value="qr" data-start="8.1" data-still="9.8">Cobro con QR</button>
+  <button type="button" class="chapter" value="delivery" data-start="10.4" data-still="13.2">Entrega</button>
+  <button type="button" class="chapter" value="thanks" data-start="13.4" data-still="15.5">Despedida</button>
+  <button type="button" class="player-key player-toggle" aria-label="Pausar" title="Pausar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+  <button type="button" class="player-key player-restart" aria-label="Reiniciar" title="Reiniciar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg></button>
+</div>
+
+  <div class="scene counter">
+    <p class="visually-hidden">Mostrador de un comercio: los productos pasan por el lector y su cliente ve cada uno en la pantalla del cliente. Al final recibe el ticket y se lleva la bolsa.</p>
+    <svg class="symbols" aria-hidden="true"><defs><radialGradient id="wall" cx=".3" cy=".2" r="1"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#f6f7f9"/><stop offset="1" stop-color="#dde1e6"/></radialGradient><linearGradient id="lane" x2="0" y2="1"><stop offset="0" stop-color="#c3c8cf"/><stop offset="0.1" stop-color="#dfe2e6"/><stop offset="0.5" stop-color="#eceef1"/><stop offset="1" stop-color="#d3d7dc"/></linearGradient><linearGradient id="top-edge" x2="0" y2="1"><stop offset="0" stop-color="#5d646f"/><stop offset="0.15" stop-color="#434954"/><stop offset="1" stop-color="#262a31"/></linearGradient><radialGradient id="shade" ><stop offset="0" stop-color="#15181d" stop-opacity="0.42"/><stop offset="0.55" stop-color="#15181d" stop-opacity="0.18"/><stop offset="1" stop-color="#15181d" stop-opacity="0"/></radialGradient><linearGradient id="dark" x2="1" y2="1"><stop offset="0" stop-color="#5c636e"/><stop offset="0.5" stop-color="#3f454f"/><stop offset="1" stop-color="#2b3038"/></linearGradient><linearGradient id="steel" ><stop offset="0" stop-color="#3a404a"/><stop offset="0.3" stop-color="#69707b"/><stop offset="0.6" stop-color="#474d57"/><stop offset="1" stop-color="#2b3038"/></linearGradient><linearGradient id="back" x2="1" y2="1"><stop offset="0" stop-color="#69717d"/><stop offset="0.35" stop-color="#3d434d"/><stop offset="1" stop-color="#1e2228"/></linearGradient><linearGradient id="skin" x2="1" y2="1"><stop offset="0" stop-color="#e3e6ea"/><stop offset="0.5" stop-color="#c3c9d0"/><stop offset="1" stop-color="#969ea8"/></linearGradient><linearGradient id="shirt" x2="1" y2="1"><stop offset="0" stop-color="#d5dae0"/><stop offset="0.5" stop-color="#b9c0c8"/><stop offset="1" stop-color="#949ca7"/></linearGradient><linearGradient id="neck" x2="0" y2="1"><stop offset="0" stop-color="#c3c9d0"/><stop offset="0.6" stop-color="#d3d7dc"/><stop offset="1" stop-color="#c6cbd2"/></linearGradient><linearGradient id="chin-shade" x2="0" y2="1"><stop offset="0.2" stop-color="#5a626e" stop-opacity="0.28"/><stop offset="0.45" stop-color="#5a626e" stop-opacity="0"/></linearGradient><linearGradient id="hair" x2="1" y2="1"><stop offset="0" stop-color="#a2a9b3"/><stop offset="1" stop-color="#767e89"/></linearGradient><linearGradient id="apron" x2="1" y2="1"><stop offset="0" stop-color="#8b929d"/><stop offset="1" stop-color="#656c77"/></linearGradient><linearGradient id="amber" ><stop offset="0" stop-color="#f6a800"/><stop offset="0.22" stop-color="#ffcf52"/><stop offset="0.55" stop-color="#fbb100"/><stop offset="1" stop-color="#dd9000"/></linearGradient><linearGradient id="coffee" ><stop offset="0" stop-color="#434953"/><stop offset="0.22" stop-color="#6a717c"/><stop offset="0.55" stop-color="#454b55"/><stop offset="1" stop-color="#262a31"/></linearGradient><linearGradient id="caramel" ><stop offset="0" stop-color="#8a4a1f"/><stop offset="0.22" stop-color="#cf8c4c"/><stop offset="0.55" stop-color="#a3602f"/><stop offset="1" stop-color="#6d3a17"/></linearGradient><linearGradient id="cheese-top" x2="1" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#f3d88c"/></linearGradient><linearGradient id="cheese-side" x2="0" y2="1"><stop offset="0" stop-color="#f6dd94"/><stop offset="1" stop-color="#e0b857"/></linearGradient><linearGradient id="paper-bag" ><stop offset="0" stop-color="#eef0f2"/><stop offset="0.2" stop-color="#fff"/><stop offset="0.75" stop-color="#f4f5f7"/><stop offset="1" stop-color="#d7dbe0"/></linearGradient><linearGradient id="glass" ><stop offset="0" stop-color="#c9ced5"/><stop offset="0.25" stop-color="#eef0f3"/><stop offset="0.6" stop-color="#cfd4da"/><stop offset="1" stop-color="#a7aeb8"/></linearGradient><linearGradient id="scanner-light" x2="0" y2="1"><stop offset="0" stop-color="#ff4a3d" stop-opacity="0.55"/><stop offset="1" stop-color="#ff4a3d" stop-opacity="0.04"/></linearGradient><radialGradient id="glow" ><stop offset="0" stop-color="#ffd166"/><stop offset="0.35" stop-color="#fbb200" stop-opacity="0.35"/><stop offset="1" stop-color="#fbb200" stop-opacity="0"/></radialGradient><linearGradient id="awning" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#15181d" stop-opacity="0.16"/></linearGradient><linearGradient id="rail" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="0.12" stop-color="#d9dde2"/><stop offset="0.9" stop-color="#b9bfc7"/><stop offset="1" stop-color="#8f96a0"/></linearGradient><g id="product-1"><g transform="translate(-17)"><path d="M-21 60c0-2 1-3 3-3h36c2 0 3 1 3 3l3 75c0 2-1 3-3 3h-42c-2 0-3-1-3-3z" fill="url(#amber)"/><path d="M-21 60c0-2 1-3 3-3h36c2 0 3 1 3 3l.5 8h-43z" fill="url(#coffee)"/><path d="M-21 69.500h42" fill="none" stroke="#b87800" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><path d="M-9 100c0-14 8-20 19-20 0 13-7 21-19 20z" fill="#2f333b"/><path d="M-8 99c5-3 10-9 14-15" fill="none" stroke="#fbb100" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="-12" y="115" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 117.5v7M-5.81818 117.5v7M-2.90909 117.5v7M-0.727273 117.5v7M2.90909 117.5v7M5.09091 117.5v7M8 117.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-17 76l-1.500 50" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/></g><g transform="translate(20)"><path d="M-21 60c0-2 1-3 3-3h36c2 0 3 1 3 3l3 75c0 2-1 3-3 3h-42c-2 0-3-1-3-3z" fill="url(#amber)"/><path d="M-21 60c0-2 1-3 3-3h36c2 0 3 1 3 3l.5 8h-43z" fill="url(#coffee)"/><path d="M-21 69.500h42" fill="none" stroke="#b87800" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><path d="M-9 100c0-14 8-20 19-20 0 13-7 21-19 20z" fill="#2f333b"/><path d="M-8 99c5-3 10-9 14-15" fill="none" stroke="#fbb100" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="-12" y="115" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 117.5v7M-5.81818 117.5v7M-2.90909 117.5v7M-0.727273 117.5v7M2.90909 117.5v7M5.09091 117.5v7M8 117.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-17 76l-1.500 50" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/></g></g><g id="product-2"><path d="M-48 112L14 82c20 2 32 12 34 26l-34 10z" fill="url(#cheese-top)"/><path d="M-48 112h62l34-5v26c0 3-2 5-5 5h-86c-3 0-5-2-5-5z" fill="url(#cheese-side)"/><path d="M-47 112.500h61l33-5" fill="none" stroke="#fffbe9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><ellipse cx="-31" cy="125" rx="5" ry="4.5" fill="#cfa444"/><ellipse cx="-30.5" cy="126" rx="4" ry="3.5" fill="#eccb78"/><ellipse cx="36" cy="119" rx="4.5" ry="4" fill="#cfa444"/><ellipse cx="36.5" cy="120" rx="3.5" ry="3" fill="#eccb78"/><ellipse cx="10" cy="96" rx="6" ry="2.8" fill="#e3c272"/><rect x="-9" y="119" width="28" height="13" rx="1.5" fill="#fff"/><path d="M-5 121.5v8M-2.27273 121.5v8M1.36364 121.5v8M4.09091 121.5v8M8.63636 121.5v8M11.3636 121.5v8M15 121.5v8" stroke="#2f333b" stroke-width="1.5"/></g><g id="product-3"><path d="M-24 65c0-2 1-3 3-3h42c2 0 3 1 3 3l4 70c0 2-1 3-3 3h-50c-2 0-3-1-3-3z" fill="url(#coffee)"/><path d="M-24 65c0-2 1-3 3-3h42c2 0 3 1 3 3l.5 7h-49z" fill="#22262c"/><path d="M-24.500 73h49" fill="none" stroke="#7b838e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><ellipse cx="0" cy="94" rx="10.5" ry="13.5" fill="#fff"/><path d="M2 81.500c-6 8 2 14-3 25" fill="none" stroke="#454b55" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-12" y="115" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 117.5v7M-5.81818 117.5v7M-2.90909 117.5v7M-0.727273 117.5v7M2.90909 117.5v7M5.09091 117.5v7M8 117.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-20 80l-2 46" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/></g><g id="product-4"><g transform="translate(-21)"><rect x="-6.5" y="33" width="13" height="12" rx="2" fill="url(#coffee)"/><path d="M-5 45h10v9c0 7 13 9 13 21v59c0 2.500-1.500 4-4 4h-28c-2.500 0-4-1.500-4-4V75c0-12 13-14 13-21z" fill="url(#amber)"/><rect x="-18" y="84" width="36" height="37" fill="#fff"/><path d="M8 84h10v37H8z" fill="#d9dce0" opacity=".6"/><ellipse cx="0" cy="95" rx="7.5" ry="7.5" fill="url(#coffee)"/><ellipse cx="0" cy="95" rx="2.6" ry="2.6" fill="#fbb200"/><rect x="-12" y="107" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 109.5v7M-5.81818 109.5v7M-2.90909 109.5v7M-0.727273 109.5v7M2.90909 109.5v7M5.09091 109.5v7M8 109.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-13 76v6M-13 124v9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/><path d="M-2 48v5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/></g><g transform="translate(21)"><rect x="-6.5" y="33" width="13" height="12" rx="2" fill="url(#coffee)"/><path d="M-5 45h10v9c0 7 13 9 13 21v59c0 2.500-1.500 4-4 4h-28c-2.500 0-4-1.500-4-4V75c0-12 13-14 13-21z" fill="url(#amber)"/><rect x="-18" y="84" width="36" height="37" fill="#fff"/><path d="M8 84h10v37H8z" fill="#d9dce0" opacity=".6"/><ellipse cx="0" cy="95" rx="7.5" ry="7.5" fill="url(#coffee)"/><ellipse cx="0" cy="95" rx="2.6" ry="2.6" fill="#fbb200"/><rect x="-12" y="107" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 109.5v7M-5.81818 109.5v7M-2.90909 109.5v7M-0.727273 109.5v7M2.90909 109.5v7M5.09091 109.5v7M8 109.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-13 76v6M-13 124v9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/><path d="M-2 48v5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/></g></g><g id="product-5"><rect x="-25" y="82" width="50" height="14" rx="3" fill="url(#coffee)"/><path d="M-20 85.500h14" fill="none" stroke="#aab1bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><path d="M-26 96h52c2 0 3 2 2.500 4l-4 34c0 2.500-2 4-4 4h-41c-2 0-4-1.500-4-4l-4-34c0-2 .5-4 2.500-4z" fill="url(#caramel)"/><path d="M-27 104h54l-2.600 22h-48.800z" fill="#fff"/><path d="M13 104h14l-2.600 22H13z" fill="#d9dce0" opacity=".6"/><rect x="-12" y="109" width="24" height="12" rx="1.5" fill="#fff"/><path d="M-8 111.5v7M-5.81818 111.5v7M-2.90909 111.5v7M-0.727273 111.5v7M2.90909 111.5v7M5.09091 111.5v7M8 111.5v7" stroke="#2f333b" stroke-width="1.5"/><path d="M-22 99v2M-20 129v4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/></g><g id="seller"><path d="M-24 0V32C-24 46-34 53-45 58L0 104 45 58C34 53 24 46 24 32V0z" fill="url(#neck)"/><path d="M-24 0V32C-24 46-34 53-45 58L0 104 45 58C34 53 24 46 24 32V0z" fill="url(#chin-shade)"/><path d="M-104 300V132c0-44 26-62 60-76C-32 88 32 88 44 56c34 14 60 32 60 76v168z" fill="url(#shirt)"/><path d="M-37 66C-26 85 26 85 37 66" fill="none" stroke="#eef0f3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-47 136L-41 58l13 9 1 69zM47 136l-6-78-13 9-1 69z" fill="url(#apron)"/><path d="M-56 138c0-5 3-8 8-8h96c5 0 8 3 8 8v162H-56z" fill="url(#apron)"/><path d="M-50 136h100" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/><path d="M-34 214h68v34c0 6-4 10-10 10h-48c-6 0-10-4-10-10z" fill="none" stroke="#4f5661" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><ellipse cx="-42" cy="-16" rx="7" ry="12" fill="#b4bbc4"/><ellipse cx="42" cy="-16" rx="7" ry="12" fill="#959da8"/><path d="M-45-30c-2-70 92-70 90 0l-3 8H-42z" fill="url(#hair)"/><path d="M-42-34c0-64 84-64 84 0 0 36-14 62-42 62s-42-26-42-62z" fill="url(#skin)"/><path d="M-45-26c-9-74 99-76 90 0-4-12-9-21-17-27-18 8-44 7-58 2-8 6-12 14-15 25z" fill="url(#hair)"/><path d="M-31-57c8-13 22-18 37-17" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".25"/></g><g id="person"><path d="M-170 330V192c0-58 46-84 112-98H58c66 14 112 40 112 98v138z" fill="url(#back)"/><path d="M-158 172c10-38 46-58 96-70" fill="none" stroke="#aab1bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><path d="M-32 40h64c0 34 12 46 38 54-12 24-128 24-140 0 26-8 38-20 38-54z" fill="#3a404a"/><path d="M-32 40h64c0 10 1 18 3 25-14 14-56 14-70 0 2-7 3-15 3-25z" fill="#1b1e24" opacity=".45"/><path d="M-60 98c18 22 102 22 120 0" fill="none" stroke="#565d68" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-57" cy="6" rx="8" ry="15" fill="#2a2e36"/><ellipse cx="57" cy="6" rx="8" ry="15" fill="#191c21"/><path d="M-58-8c0-88 116-88 116 0 0 48-22 78-58 78s-58-30-58-78z" fill="url(#back)"/><path d="M-45-34c8-22 24-31 44-32" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".2"/></g><g id="seller-back"><path d="M-170 330V192c0-58 46-84 112-98H58c66 14 112 40 112 98v138z" fill="url(#shirt)"/><path d="M-32 40h64c0 34 12 46 38 54-12 24-128 24-140 0 26-8 38-20 38-54z" fill="url(#neck)"/><path d="M-32 40h64c0 10 1 18 3 25-14 14-56 14-70 0 2-7 3-15 3-25z" fill="#5a626e" opacity=".3"/><path d="M-60 98c18 22 102 22 120 0" fill="none" stroke="#eef0f3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-86 103l24-7 92 234H4zM86 103l-24-7-92 234H-4z" fill="url(#apron)"/><ellipse cx="-56" cy="8" rx="9" ry="16" fill="#b4bbc4"/><ellipse cx="56" cy="8" rx="9" ry="16" fill="#959da8"/><path d="M-58-8c0-88 116-88 116 0 0 30-6 52-16 64-22 10-62 10-84 0-10-12-16-34-16-64z" fill="url(#hair)"/><path d="M-45-34c8-22 24-31 44-32" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".25"/></g><g id="back-monitor"><ellipse cx="156" cy="470" rx="78" ry="9" fill="url(#shade)"/><path d="M140 412h32v50h-32z" fill="url(#steel)"/><rect x="98" y="458" width="116" height="12" rx="6" fill="url(#dark)"/><rect x="58" y="296" width="196" height="124" rx="9" fill="url(#dark)"/><path d="M66 297.500h180" fill="none" stroke="#9aa2ad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><circle cx="156" cy="356" r="10" fill="none" stroke="#7d858f" stroke-width="4"/><path d="M80 398h44M80 404h44M188 398h44M188 404h44" fill="none" stroke="#23272e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/></g><g id="jars"><ellipse cx="31" cy="0" rx="42" ry="7" fill="url(#shade)"/><ellipse cx="100" cy="0" rx="26" ry="5" fill="url(#shade)"/><path d="M2-86h58c3 0 4 2 4 5v73c0 5-3 8-8 8H6c-5 0-8-3-8-8v-73c0-3 1-5 4-5z" fill="url(#glass)"/><rect x="-1" y="-104" width="64" height="19" rx="4" fill="url(#hair)"/><path d="M6-99h22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><rect x="11" y="-68" width="40" height="36" rx="2" fill="#fff"/><path d="M18-56h26M18-47h17" fill="none" stroke="#aab1bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="91" y="-133" width="18" height="16" rx="2" fill="url(#hair)"/><path d="M92-117h16c0 18 9 20 9 34v76c0 4-3 7-7 7H90c-4 0-7-3-7-7v-76c0-14 9-16 9-34z" fill="url(#glass)"/><rect x="83" y="-64" width="34" height="32" fill="#fff"/><path d="M89-78v8M89-26v14" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/></g><g id="stand"><ellipse cx="54" cy="70" rx="112" ry="12" fill="url(#shade)"/><path d="M36 0h36v62H36z" fill="url(#steel)"/><rect x="-28" y="56" width="164" height="14" rx="7" fill="url(#dark)"/><path d="M-20 58h148" fill="none" stroke="#aab1bb" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></g><g id="scanner-foot"><ellipse cx="0" cy="5" rx="52" ry="8" fill="url(#shade)"/><ellipse cx="0" cy="1" rx="36" ry="7" fill="url(#dark)"/><path d="M-30-1c12-5 48-5 60 0" fill="none" stroke="#aab1bb" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><path d="M-5.500-126h11V0h-11z" fill="url(#steel)"/></g><g id="scanner-head"><rect x="-35" y="-140" width="70" height="30" rx="8" fill="url(#dark)"/><path d="M-26-138.500h52" fill="none" stroke="#aab1bb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><rect x="-25" y="-119" width="50" height="6" rx="3" fill="#7d1410"/><rect x="-21" y="-117.5" width="42" height="2.6" rx="1.3" fill="#ff5a4c"/></g><g id="bag"><ellipse cx="0" cy="10" rx="104" ry="11" fill="url(#shade)"/><path d="M-33-128c0-46 66-46 66 0" fill="none" stroke="#7c8490" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-76-132h152l8 136c0 4-2 6-6 6H-78c-4 0-6-2-6-6z" fill="url(#paper-bag)"/><path d="M56-132h20l8 136c0 4-2 6-6 6H70z" fill="#c3c9d0" opacity=".55"/><path d="M-76-132h152l1 15H-77z" fill="#d9dde2"/><path d="M-76.500-117h153" fill="none" stroke="#aab1bb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><path d="M-33-128c0-38 66-38 66 0" fill="none" stroke="#2f333b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-32-38c2-38 24-58 64-58 2 40-18 64-56 58l-9 12-6-4z" fill="#1f4d3a"/><path d="M-32-36c14-10 34-28 48-46" fill="none" stroke="#4f8069" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g id="printer"><ellipse cx="134" cy="84" rx="160" ry="12" fill="url(#shade)"/><rect x="0" y="0" width="268" height="92" rx="12" fill="url(#dark)"/><rect x="1" y="1" width="266" height="20" rx="11" fill="#6c747f" opacity=".35"/><rect x="12" y="1" width="244" height="7" rx="3.5" fill="#0f1114"/><rect x="20" y="34" width="112" height="32" rx="5" fill="#262a31" opacity=".75"/><path d="M30 42h56M30 50h36" fill="none" stroke="#5d646f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="240" cy="36" rx="8" ry="8" fill="url(#glow)"/><ellipse cx="240" cy="36" rx="4.5" ry="4.5" fill="#ffc93f"/><path d="M24 80h84" fill="none" stroke="#22262c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 9"/></g></defs></svg>
+
+    <svg class="wide" viewBox="0 0 1120 640" aria-hidden="true"><rect x="0" y="0" width="1120" height="480" fill="url(#wall)"/><use href="#seller" transform="translate(250 170)"/><rect x="0" y="480" width="1120" height="160" fill="url(#lane)"/><use href="#back-monitor"/><use href="#jars" transform="translate(312 470)"/><use href="#stand" transform="translate(706 400)"/><rect x="742" y="400" width="36" height="10" fill="#15181d" opacity=".35"/><rect x="0" y="470" width="1120" height="18" fill="url(#top-edge)"/><path d="M0 471h1120" fill="none" stroke="#aab1bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+
+    <svg class="narrow" viewBox="0 0 375 600" aria-hidden="true"><rect x="0" y="0" width="375" height="430" fill="url(#wall)"/><use href="#seller" transform="translate(66 235) scale(.62)"/><rect x="0" y="430" width="375" height="170" fill="url(#lane)"/><rect x="239.7" y="312" width="23.8" height="80" fill="url(#steel)"/><use href="#back-monitor" transform="translate(-71 171) scale(.53)"/><use href="#jars" transform="translate(72 420) scale(.5)"/><use href="#stand" transform="translate(216 374) scale(.66)"/><rect x="0" y="420" width="375" height="18" fill="url(#top-edge)"/><path d="M0 421h375" fill="none" stroke="#aab1bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+
+    <div class="customer-screen">
+      <div class="stage-cart">
+        <picture><source media="(max-width: 600px)" srcset="/images/display/standby-mobile_hu_a9275dc4ec4b5862.webp" width="720" height="960"><img src="/images/display/standby_hu_8bd344f5678ccfc6.webp" srcset="/images/display/standby_hu_91fee16067ea5b89.webp 800w, /images/display/standby_hu_8bd344f5678ccfc6.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-1"><source media="(max-width: 600px)" srcset="/images/display/cart-1-mobile_hu_e0b8141ee1a71937.webp" width="720" height="960"><img src="/images/display/cart-1_hu_f38811ad89de6708.webp" srcset="/images/display/cart-1_hu_a15597219a3166c4.webp 800w, /images/display/cart-1_hu_f38811ad89de6708.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-2"><source media="(max-width: 600px)" srcset="/images/display/cart-2-mobile_hu_93784a2ed7f62f62.webp" width="720" height="960"><img src="/images/display/cart-2_hu_11c6a0f48eee3d2e.webp" srcset="/images/display/cart-2_hu_e2c4beef4361f1df.webp 800w, /images/display/cart-2_hu_11c6a0f48eee3d2e.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-3"><source media="(max-width: 600px)" srcset="/images/display/cart-3-mobile_hu_226177e6526a3904.webp" width="720" height="960"><img src="/images/display/cart-3_hu_e682b92d3ea643bd.webp" srcset="/images/display/cart-3_hu_bbaeb51f6623f6d5.webp 800w, /images/display/cart-3_hu_e682b92d3ea643bd.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-4"><source media="(max-width: 600px)" srcset="/images/display/cart-4-mobile_hu_e83612059414e158.webp" width="720" height="960"><img src="/images/display/cart-4_hu_eeeb73d8815e76ef.webp" srcset="/images/display/cart-4_hu_a8922ed68e641cce.webp 800w, /images/display/cart-4_hu_eeeb73d8815e76ef.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-5"><source media="(max-width: 600px)" srcset="/images/display/cart-5-mobile_hu_f6bfc6f221afdd17.webp" width="720" height="960"><img src="/images/display/cart-5_hu_fd831612f1b21c98.webp" srcset="/images/display/cart-5_hu_f723333ed4c76f89.webp 800w, /images/display/cart-5_hu_fd831612f1b21c98.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="cart-6"><source media="(max-width: 600px)" srcset="/images/display/cart-mobile_hu_5dc435a33f21e9c4.webp" width="720" height="960"><img src="/images/display/cart_hu_e0aa36179448b5bf.webp" srcset="/images/display/cart_hu_5c5f038d15c595f3.webp 800w, /images/display/cart_hu_e0aa36179448b5bf.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="Pantalla del cliente con cinco productos, la oferta, el cupón y el total de $38.970,00" loading="lazy"></picture>
+      </div>
+      <picture class="stage-payment"><source media="(max-width: 600px)" srcset="/images/display/payment-mobile_hu_f8445ed25a984d24.webp" width="720" height="960"><img src="/images/display/payment_hu_6fdf2fef2c62f0a5.webp" srcset="/images/display/payment_hu_851580fca06ba5db.webp 800w, /images/display/payment_hu_6fdf2fef2c62f0a5.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="Pantalla del cliente: a pagar $38.970,00, recibido $20.000,00 en efectivo, falta $18.970,00" loading="lazy"></picture>
+      <picture class="stage-qr"><source media="(max-width: 600px)" srcset="/images/display/qr-mobile_hu_e2f96bbfe37deda3.webp" width="720" height="960"><img src="/images/display/qr_hu_4cefcb88d4ade3cb.webp" srcset="/images/display/qr_hu_b28b06558f13d7e3.webp 800w, /images/display/qr_hu_4cefcb88d4ade3cb.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="Pantalla del cliente con el importe de $18.970,00 y el código QR para escanear" loading="lazy"></picture>
+      <div class="stage-delivery">
+        <picture><source media="(max-width: 600px)" srcset="/images/display/delivery-0-mobile_hu_6f864552bc0a4138.webp" width="720" height="960"><img src="/images/display/delivery-0_hu_29e963242a5ae553.webp" srcset="/images/display/delivery-0_hu_e56eb2c2b6708299.webp 800w, /images/display/delivery-0_hu_29e963242a5ae553.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="delivery-1"><source media="(max-width: 600px)" srcset="/images/display/delivery-1-mobile_hu_b42a58e009cc9fb6.webp" width="720" height="960"><img src="/images/display/delivery-1_hu_15678756e6624c77.webp" srcset="/images/display/delivery-1_hu_62e4d75cdae91d4.webp 800w, /images/display/delivery-1_hu_15678756e6624c77.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="delivery-2"><source media="(max-width: 600px)" srcset="/images/display/delivery-2-mobile_hu_b6b90f52ed7b41c0.webp" width="720" height="960"><img src="/images/display/delivery-2_hu_3c7beabafceaa8f0.webp" srcset="/images/display/delivery-2_hu_2561772dafecb2c.webp 800w, /images/display/delivery-2_hu_3c7beabafceaa8f0.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="delivery-3"><source media="(max-width: 600px)" srcset="/images/display/delivery-3-mobile_hu_86e891bc7fbc3eb7.webp" width="720" height="960"><img src="/images/display/delivery-3_hu_fab93b128cc11104.webp" srcset="/images/display/delivery-3_hu_cef8d07cb257602f.webp 800w, /images/display/delivery-3_hu_fab93b128cc11104.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="delivery-4"><source media="(max-width: 600px)" srcset="/images/display/delivery-4-mobile_hu_326fd8e25d669205.webp" width="720" height="960"><img src="/images/display/delivery-4_hu_152acc275e8ccf01.webp" srcset="/images/display/delivery-4_hu_706124e59922dde6.webp 800w, /images/display/delivery-4_hu_152acc275e8ccf01.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="" loading="lazy"></picture>
+        <picture class="delivery-5"><source media="(max-width: 600px)" srcset="/images/display/delivery-5-mobile_hu_bf4bc807acb4d877.webp" width="720" height="960"><img src="/images/display/delivery-5_hu_dcbec9b4c307392.webp" srcset="/images/display/delivery-5_hu_cee11cb388a3e52e.webp 800w, /images/display/delivery-5_hu_dcbec9b4c307392.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="Pantalla del cliente con los cinco productos entregados, tildados, y la venta pagada" loading="lazy"></picture>
+      </div>
+      <picture class="stage-thanks"><source media="(max-width: 600px)" srcset="/images/display/thanks-mobile_hu_40bb6de04a4dc3c2.webp" width="720" height="960"><img src="/images/display/thanks_hu_177e229e85d9de0d.webp" srcset="/images/display/thanks_hu_5416e139a3869b05.webp 800w, /images/display/thanks_hu_177e229e85d9de0d.webp 1600w" sizes="(max-width: 600px) 67vw, 45vw" width="1600" height="900" alt="Pantalla del cliente con el logo del comercio y ¡Gracias por su compra!" loading="lazy"></picture>
+    </div>
+    <svg class="over wide" viewBox="0 0 1120 640" aria-hidden="true"><g transform="translate(0 626)"><g transform="translate(560) scale(1)"><use href="#scanner-foot"/></g><g class="product product-1"><g class="shade"><ellipse cx="0" cy="0" rx="60" ry="7" fill="url(#shade)"/></g><use href="#product-1" transform="scale(1) translate(0 -138)"/></g><g class="product product-2"><g class="shade"><ellipse cx="0" cy="0" rx="60" ry="7" fill="url(#shade)"/></g><use href="#product-2" transform="scale(1) translate(0 -138)"/></g><g class="product product-3"><g class="shade"><ellipse cx="0" cy="0" rx="40" ry="7" fill="url(#shade)"/></g><use href="#product-3" transform="scale(1) translate(0 -138)"/></g><g class="product product-4"><g class="shade"><ellipse cx="0" cy="0" rx="60" ry="7" fill="url(#shade)"/></g><use href="#product-4" transform="scale(1) translate(0 -138)"/></g><g class="product product-5"><g class="shade"><ellipse cx="0" cy="0" rx="40" ry="7" fill="url(#shade)"/></g><use href="#product-5" transform="scale(1) translate(0 -138)"/></g><g transform="translate(560) scale(1)"><g class="scanner-beam"><path d="M-18-112h36L48 0h-96z" fill="url(#scanner-light)"/><path d="M-40-15h80" fill="none" stroke="#ff4a3d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/></g><use href="#scanner-head"/></g></g></svg>
+<svg class="over narrow" viewBox="0 0 375 600" aria-hidden="true"><g transform="translate(0 592)"><g transform="translate(224) scale(0.7)"><use href="#scanner-foot"/></g><g class="product product-1"><g class="shade"><ellipse cx="0" cy="0" rx="42.0" ry="4.8999999999999995" fill="url(#shade)"/></g><use href="#product-1" transform="scale(0.7) translate(0 -138)"/></g><g class="product product-2"><g class="shade"><ellipse cx="0" cy="0" rx="42.0" ry="4.8999999999999995" fill="url(#shade)"/></g><use href="#product-2" transform="scale(0.7) translate(0 -138)"/></g><g class="product product-3"><g class="shade"><ellipse cx="0" cy="0" rx="28.0" ry="4.8999999999999995" fill="url(#shade)"/></g><use href="#product-3" transform="scale(0.7) translate(0 -138)"/></g><g class="product product-4"><g class="shade"><ellipse cx="0" cy="0" rx="42.0" ry="4.8999999999999995" fill="url(#shade)"/></g><use href="#product-4" transform="scale(0.7) translate(0 -138)"/></g><g class="product product-5"><g class="shade"><ellipse cx="0" cy="0" rx="28.0" ry="4.8999999999999995" fill="url(#shade)"/></g><use href="#product-5" transform="scale(0.7) translate(0 -138)"/></g><g transform="translate(224) scale(0.7)"><g class="scanner-beam"><path d="M-18-112h36L48 0h-96z" fill="url(#scanner-light)"/><path d="M-40-15h80" fill="none" stroke="#ff4a3d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/></g><use href="#scanner-head"/></g></g></svg>
+
+    <div class="counter-printer"><div><img src="/images/receipts/ticket-counter_hu_755962b23236fec9.webp" width="656" height="1302" alt="Ticket de la venta del mostrador: cinco productos, la oferta, el cupón y el total de $38.970,00" loading="lazy"></div></div>
+    <svg class="over wide" viewBox="0 0 1120 640" aria-hidden="true"><g transform="translate(0 492)"><g class="customer"><use href="#person"/></g></g><g transform="translate(0 626)"><g class="bag"><use href="#bag"/></g></g></svg>
+<svg class="over narrow" viewBox="0 0 375 600" aria-hidden="true"><g transform="translate(0 508)"><g class="customer"><use href="#person" transform="scale(.55)"/></g></g><g transform="translate(0 592)"><g class="bag"><use href="#bag" transform="scale(.72)"/></g></g></svg>
+
+    <b class="label-you" aria-hidden="true">Usted</b><b class="label-customer" aria-hidden="true">Su cliente</b>
+  </div>
+</div>
+
+  </div>
+</section>
+<section class="section" data-section="etiquetas">
+  <div class="wrap scene-block">
+    <div class="stack">
+      <h2>El precio al día, también en la góndola</h2>
+      <p class="lead">Cuando un precio cambia, Gestologic le muestra qué etiquetas quedaron viejas. Usted elige los productos, y las etiquetas nuevas salen impresas en una tira, listas para colocar.</p>
+    </div>
+    <div class="scene-player" role="group" aria-label="Imprimir etiquetas de precio, paso a paso" data-length="16">
+  <div class="player" hidden>
+  <button type="button" class="chapter" value="choose" data-start="0" data-still="4.4">Selección</button>
+  <button type="button" class="chapter" value="setup" data-start="4.6" data-still="7.6">Configuración</button>
+  <button type="button" class="chapter" value="print" data-start="8" data-still="10.5">Impresión</button>
+  <button type="button" class="chapter" value="shelf" data-start="10.8" data-still="14">Góndola</button>
+  <button type="button" class="player-key player-toggle" aria-label="Pausar" title="Pausar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+  <button type="button" class="player-key player-restart" aria-label="Reiniciar" title="Reiniciar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg></button>
+</div>
+
+  <div class="scene shelf">
+    <p class="visually-hidden">Desde su computadora, usted elige los productos, configura las etiquetas y las imprime en la impresora térmica. Cada etiqueta, con su precio y su código QR, va a la góndola.</p>
+    <svg class="wide" viewBox="0 0 1120 700" aria-hidden="true"><rect x="0" y="0" width="1120" height="560" fill="url(#wall)"/><use href="#stand" transform="translate(318 470)"/><rect x="354" y="476" width="36" height="10" fill="#15181d" opacity=".3"/><rect x="0" y="558" width="1120" height="142" fill="url(#lane)"/><rect x="0" y="540" width="1120" height="18" fill="url(#top-edge)"/><path d="M0 541h1120" fill="none" stroke="#aab1bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+<svg class="narrow" viewBox="0 0 375 600" aria-hidden="true"><rect x="0" y="0" width="375" height="290" fill="url(#wall)"/><path d="M165 262h45v26h-45z" fill="url(#steel)"/><rect x="0" y="290" width="375" height="310" fill="url(#lane)"/><rect x="0" y="286" width="375" height="10" fill="url(#top-edge)"/></svg>
+
+    <div class="shelf-monitor"><div class="shelf-camera">
+      <div class="labels-open"><img src="/images/labels/open_hu_531330a2c306fd30.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-list"><img src="/images/labels/list_hu_7382474f6a272b3b.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-chosen1"><img src="/images/labels/chosen1_hu_76e852fc5e9a1314.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-chosen2"><img src="/images/labels/chosen2_hu_2ee58281c51a6f17.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-chosen3"><img src="/images/labels/chosen3_hu_158b6a0ba9a3a764.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-dialog"><img src="/images/labels/dialog_hu_34e8b0278792c1c8.webp" width="1060" height="790" alt="" loading="lazy"></div>
+      <div class="labels-qr"><img src="/images/labels/qr_hu_b5b57eaa0e8c3a1d.webp" width="1060" height="790" alt="Gestologic: ventana para imprimir etiquetas de precio, con las copias, el alto, el código QR y la vista previa de la etiqueta" loading="lazy"></div>
+      <svg class="mouse" viewBox="0 0 20 28" aria-hidden="true"><path d="M1 1v21l5-5 4 9 4-2-4-8h7z" fill="#fff" stroke="#2f333b" stroke-width="1.8"/></svg>
+    </div></div>
+    <svg class="over wide" viewBox="0 0 1120 700" aria-hidden="true"><defs><clipPath id="shelf-slot-wide"><path d="M0 0H1120V626H0z"/></clipPath></defs><path d="M720 30h12v246h-12zM1094 30h12v246h-12z" fill="url(#steel)"/><path d="M726 44v210M1100 44v210" stroke="#23272e" stroke-width="3" stroke-dasharray="7 9"/><ellipse cx="795" cy="189" rx="44" ry="8" fill="url(#shade)"/><ellipse cx="912" cy="189" rx="44" ry="8" fill="url(#shade)"/><ellipse cx="1030" cy="189" rx="66" ry="8" fill="url(#shade)"/><use href="#product-3" transform="translate(795 190) scale(1.0) translate(0 -138)"/><use href="#product-5" transform="translate(912 190) scale(1.0) translate(0 -138)"/><use href="#product-1" transform="translate(1030 190) scale(1.0) translate(0 -138)"/><ellipse cx="913" cy="256" rx="186" ry="15" fill="url(#shade)"/><path d="M728 188h370v9H728z" fill="url(#top-edge)"/><path d="M728 189h370" stroke="#aab1bb" stroke-width="1.5"/><path d="M728 197h370v52a4 4 0 0 1-4 4H732a4 4 0 0 1-4-4z" fill="url(#rail)"/><g clip-path="url(#shelf-slot-wide)"><g class="label-strip"><image href="/images/labels/label-1_hu_1981b68057cded84.webp" width="576" height="256" transform="translate(806 336) scale(0.375)"/><image href="/images/labels/label-2_hu_241940f983b3c0f1.webp" width="576" height="256" transform="translate(806 432) scale(0.375)"/><image href="/images/labels/label-3_hu_deff58a25726ac37.webp" width="576" height="256" transform="translate(806 528) scale(0.375)"/></g></g><use href="#printer" transform="translate(780 622)"/><image class="label label-1" href="/images/labels/label-1_hu_1981b68057cded84.webp" width="576" height="256"/><image class="label label-2" href="/images/labels/label-2_hu_241940f983b3c0f1.webp" width="576" height="256"/><image class="label label-3" href="/images/labels/label-3_hu_deff58a25726ac37.webp" width="576" height="256"/><use href="#seller-back" transform="translate(176 598) scale(0.78)"/></svg>
+    <svg class="over narrow" viewBox="0 0 375 600" aria-hidden="true"><defs><clipPath id="shelf-slot-narrow"><path d="M0 0H375V558H0z"/></clipPath></defs><use href="#product-3" transform="translate(78 375) scale(0.56) translate(0 -138)"/><use href="#product-5" transform="translate(188 375) scale(0.56) translate(0 -138)"/><use href="#product-1" transform="translate(297 375) scale(0.56) translate(0 -138)"/><ellipse cx="78" cy="374" rx="27.0" ry="7.2" fill="url(#shade)"/><ellipse cx="188" cy="374" rx="27.0" ry="7.2" fill="url(#shade)"/><ellipse cx="297" cy="374" rx="37.800000000000004" ry="7.2" fill="url(#shade)"/><ellipse cx="187" cy="424" rx="170" ry="12" fill="url(#shade)"/><path d="M20 374h335v8H20z" fill="url(#top-edge)"/><path d="M20 375h335" stroke="#aab1bb" stroke-width="1.2"/><path d="M20 382h335v38a3 3 0 0 1-3 3H23a3 3 0 0 1-3-3z" fill="url(#rail)"/><g clip-path="url(#shelf-slot-narrow)"><g class="label-strip"><image href="/images/labels/label-1_hu_1981b68057cded84.webp" width="576" height="256" transform="translate(214 412) scale(0.1875)"/><image href="/images/labels/label-2_hu_241940f983b3c0f1.webp" width="576" height="256" transform="translate(214 460) scale(0.1875)"/><image href="/images/labels/label-3_hu_deff58a25726ac37.webp" width="576" height="256" transform="translate(214 508) scale(0.1875)"/></g></g><use href="#printer" transform="translate(194 554) scale(.552)"/><image class="label label-1" href="/images/labels/label-1_hu_1981b68057cded84.webp" width="576" height="256"/><image class="label label-2" href="/images/labels/label-2_hu_241940f983b3c0f1.webp" width="576" height="256"/><image class="label label-3" href="/images/labels/label-3_hu_deff58a25726ac37.webp" width="576" height="256"/><use href="#seller-back" transform="translate(70 512) scale(0.62)"/></svg>
+    <b class="label-you" aria-hidden="true">Usted</b>
+  </div>
+</div>
+
+  </div>
+</section>
+<section class="section section-soft loyalty" data-section="fidelizacion">
+  <div class="wrap">
+    <h2>El Triángulo de Retención de Clientes</h2>
+    <p class="loyalty-phrase">Un cliente viene por las <em>OFERTAS</em>, vuelve por los <em>CUPONES</em> y se queda por los <em>PUNTOS</em></p>
+    <svg class="triangle" viewBox="0 0 640 560" role="img" aria-label="Triángulo con flechas: de ofertas a cupones, de cupones a puntos y de puntos otra vez a ofertas">
+  <defs><marker id="tip" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#fbb200"/></marker></defs>
+  <path d="M320 122L320 206M320 206L274 232M320 206L366 232M320 122L274 232M320 122L366 232M274 232L219 280M366 232L421 280M219 280L216 352M421 280L424 352M216 352L234 402M424 352L406 402M118 438L216 352M522 438L424 352M118 438L234 402M522 438L406 402M234 402L320 438M406 402L320 438" fill="none" stroke="#858b94" stroke-width="1.6"/>
+  <path d="M320 122L522 438H118z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="219" cy="280" r="6.5" fill="#fff"/><circle cx="421" cy="280" r="6.5" fill="#fff"/><circle cx="320" cy="438" r="6.5" fill="#fff"/><circle cx="320" cy="206" r="4.5" fill="#fff"/><circle cx="274" cy="232" r="4.5" fill="#fff"/><circle cx="366" cy="232" r="4.5" fill="#fff"/><circle cx="216" cy="352" r="4.5" fill="#fff"/><circle cx="424" cy="352" r="4.5" fill="#fff"/><circle cx="234" cy="402" r="4.5" fill="#fff"/><circle cx="406" cy="402" r="4.5" fill="#fff"/>
+  <g fill="none" stroke="#fbb200" stroke-width="9" stroke-linecap="round"><path d="M72 366C80 252 142 152 230 108" marker-end="url(#tip)"/><path d="M410 108C498 152 560 252 568 366" marker-end="url(#tip)"/><path d="M418 490C364 505 288 505 234 491" marker-end="url(#tip)"/></g>
+  <rect x="276.1" y="246.0" width="40.1" height="40.1" fill="#fbb200"/><rect x="323.9" y="246.0" width="40.1" height="20.0" fill="#fbb200"/><rect x="323.9" y="274.1" width="40.1" height="40.1" fill="#fbb200"/><rect x="256.0" y="294.2" width="60.2" height="52.1" fill="#fbb200"/><rect x="323.9" y="322.3" width="60.1" height="44.1" fill="#fbb200"/><g stroke="#fff" stroke-width="1.6"><path d="M296.1 266.0L344.2 256.0"/><path d="M296.1 266.0L344.2 294.1"/><path d="M296.1 266.0L286.1 320.2"/><path d="M344.2 256.0L344.2 294.1"/><path d="M344.2 294.1L286.1 320.2"/><path d="M344.2 294.1L353.9 344.3"/><path d="M286.1 320.2L353.9 344.3"/></g><circle cx="296.1" cy="266.0" r="5.7" fill="#fff"/><circle cx="344.2" cy="256.0" r="4.2" fill="#fff"/><circle cx="344.2" cy="294.1" r="5.4" fill="#fff"/><circle cx="286.1" cy="320.2" r="8.2" fill="#fff"/><circle cx="353.9" cy="344.3" r="6.5" fill="#fff"/>
+  <image href="/images/wordmark_hu_68a9b321ef75f8a3.webp" x="256" y="374" width="128" height="25"/>
+  <circle cx="320" cy="122" r="46" fill="#3a404a" stroke="#fbb200" stroke-width="8"/><g transform="translate(320 122)"><path d="M-25-16h50a3 3 0 0 1 3 3v7a6 6 0 0 0 0 12v7a3 3 0 0 1-3 3h-50a3 3 0 0 1-3-3v-7a6 6 0 0 0 0-12v-7a3 3 0 0 1 3-3z" fill="#fff"/><path d="M-15-9v18M-10-9v18M-4-9v18M1-9v18M7-9v18M11-9v18M16-9v18" stroke="#2f333b" stroke-width="2.6"/></g><circle cx="118" cy="438" r="46" fill="#3a404a" stroke="#fbb200" stroke-width="8"/><g transform="translate(118 438)"><g transform="rotate(-14)"><path d="M0-24l17 15v31a4 4 0 0 1-4 4h-26a4 4 0 0 1-4-4V-9z" fill="#fbb200"/><circle cy="-11" r="3.6" fill="#3a404a"/><text y="17" font-size="21" font-weight="700" text-anchor="middle" fill="#2f333b">%</text></g></g><circle cx="522" cy="438" r="46" fill="#3a404a" stroke="#fbb200" stroke-width="8"/><g transform="translate(522 438)"><path d="M0-27l8 16.800 18.500 2.600L13 5.500l3.200 18.400L0 15.200l-16.200 8.700L-13 5.500l-13.500-13.100L-8-10.200z" fill="#fbb200"/></g>
+  <text x="320" y="26" text-anchor="middle" fill="#fff"><tspan font-size="24">vuelve por los</tspan><tspan x="320" dy="33" font-size="33" font-weight="700" fill="#fbb200">CUPONES</tspan></text><text x="118" y="518" text-anchor="middle" fill="#fff"><tspan font-size="24">viene por las</tspan><tspan x="118" dy="33" font-size="33" font-weight="700" fill="#fbb200">OFERTAS</tspan></text><text x="522" y="518" text-anchor="middle" fill="#fff"><tspan font-size="24">se queda por los</tspan><tspan x="522" dy="33" font-size="33" font-weight="700" fill="#fbb200">PUNTOS</tspan></text>
+</svg>
+
+    <ul class="incentives">
+      <li>
+        <h3>Ofertas</h3>
+        <p>La oferta es lo que llama la atención de alguien que todavía no conoce su negocio: da un motivo para entrar por primera vez.</p>
+        <div class="excerpt"><img src="/images/receipts/excerpt-offer_hu_b0a3c02097fdd257.webp" width="548" height="74" alt="En el ticket: Semana de la yerba, 20 % de descuento, $2.000,00 menos" loading="lazy"></div>
+      </li>
+      <li>
+        <h3>Cupones</h3>
+        <p>El cupón se entrega en una compra y se usa en la siguiente: deja algo pendiente, una razón concreta para volver.</p>
+        <div class="excerpt"><img src="/images/receipts/excerpt-coupon_hu_5d43a624ffc6b158.webp" width="548" height="99" alt="Cupón de descuento con el código VUELVA10" loading="lazy"></div>
+      </li>
+      <li>
+        <h3>Puntos</h3>
+        <p>Los puntos se acumulan con el tiempo. Cuantos más puntos tenga un cliente, menos querrá irse a otro lado.</p>
+        <div class="excerpt"><img src="/images/receipts/excerpt-points_hu_ac952f024ab3632b.webp" width="548" height="99" alt="En el ticket: 147 puntos ganados y un saldo de 1840" loading="lazy"></div>
+      </li>
+    </ul>
+    <p class="loyalty-closing">Las ofertas, los cupones y los puntos se potencian entre sí, y por eso están integrados en Gestologic 2.</p>
+  </div>
+</section>
+<section class="section section-dark privacy" data-section="sus_datos">
+  <div class="wrap pair">
+    <div class="stack">
+      <h2><span class="alert"><svg class="alert-sign" viewBox="0 0 64 58" aria-hidden="true"><path d="M27 4.500a6 6 0 0 1 10 0l25 43a6 6 0 0 1-5 9H7a6 6 0 0 1-5-9z" fill="url(#amber)"/><path d="M28.500 6.500L5 47" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".6"/><path d="M32 19v17" stroke="#2f333b" stroke-width="6.500" stroke-linecap="round"/><circle cx="32" cy="46.500" r="3.900" fill="#2f333b"/></svg>
+¡Atención!</span> Cuide los datos de su negocio</h2>
+      <p class="lead">Si usted no tiene tienda online y sólo atiende en su local físico, <strong>¿para qué correr el riesgo de guardar sus ventas en Internet?</strong></p>
+      <p class="lead">Ver su negocio por Internet, desde cualquier lugar, suena muy bien. Pero es <strong>un arma de doble filo</strong>: para eso, los programas web guardan su información <strong>fuera de su computadora y fuera de su control</strong>. Y por donde entra usted, también puede intentar entrar un ladrón.</p>
+      <p class="lead">Hoy los ladrones usan inteligencia artificial y son mucho más peligrosos que antes.</p>
+      <ul class="reasons risks">
+        <li><h3>Usted no decide cómo se cuidan sus datos</h3><p>Están en computadoras de otra empresa, con sus reglas.</p></li>
+        <li><h3>Usted no pone los límites</h3><p>Muchas veces hay un tope de uso y, si lo pasa, tiene que pagar más.</p></li>
+      </ul>
+    </div>
+    <figure class="flow flow-risky">
+      <figcaption><svg class="alert-sign" viewBox="0 0 64 58" aria-hidden="true"><path d="M27 4.500a6 6 0 0 1 10 0l25 43a6 6 0 0 1-5 9H7a6 6 0 0 1-5-9z" fill="url(#amber)"/><path d="M28.500 6.500L5 47" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".6"/><path d="M32 19v17" stroke="#2f333b" stroke-width="6.500" stroke-linecap="round"/><circle cx="32" cy="46.500" r="3.900" fill="#2f333b"/></svg>
+Con programas en la web</figcaption>
+      <input type="checkbox" id="flow-pause" aria-label="Pausar la animación">
+      <svg class="wide" viewBox="0 30 604 292" role="img" aria-label="Con programas en la web, las ventas y los clientes van y vienen entre su negocio e Internet, donde hay ladrones al acecho"><rect x="0" y="314" width="604" height="5" fill="#8d4a4c"/><path d="M242 136H372" fill="none" stroke="#ff9d94" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><path d="M242 180H382" fill="none" stroke="#ff9d94" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><g class="sent"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="sent late"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="received"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="received late"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(2 44) scale(.6)"><rect x="20" y="124" width="370" height="326" fill="url(#steel)" stroke="#6b7079" stroke-width="1.5"/><rect x="44" y="172" width="322" height="248" fill="url(#wall)"/><rect x="44" y="396" width="322" height="8" fill="url(#top-edge)"/><rect x="44" y="404" width="322" height="16" fill="url(#lane)"/><rect x="182" y="374" width="46" height="16" fill="url(#steel)"/><rect x="148" y="388" width="114" height="10" rx="5" fill="url(#dark)"/><rect x="54" y="168" width="302" height="212" rx="9" fill="url(#dark)"/><rect x="62" y="176" width="286" height="196" fill="#fff"/><rect x="62" y="176" width="286" height="64" fill="#b3403a"/><path d="M72 196v-9a5 5 0 0 1 5-5h84a5 5 0 0 1 5 5v9z" fill="#f6dcd9"/><rect x="80" y="187" width="44" height="5" rx="2.5" fill="#c98a86"/><ellipse cx="306" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><ellipse cx="320" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><ellipse cx="334" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><rect x="69" y="199" width="272" height="35" rx="17" fill="#fff"/><text x="205" y="225" font-size="26" font-weight="700" text-anchor="middle" fill="#2f333b">www.suprograma…</text><rect x="72" y="248" width="266" height="56" fill="#f1f2f4"/><rect x="72" y="248" width="7" height="56" fill="#d9574d"/><g transform="translate(90 258) scale(1.5)"><path d="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2zM3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.500 6 2 4.500 3.500 3 2v20z" fill="#2f333b"/></g><text x="138" y="288.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Ventas</text><rect x="72" y="310" width="266" height="56" fill="#f1f2f4"/><rect x="72" y="310" width="7" height="56" fill="#d9574d"/><g transform="translate(90 320) scale(1.5)"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm0 2c-2.670 0-8 1.340-8 4v2h16v-2c0-2.660-5.330-4-8-4z" fill="#2f333b"/></g><text x="138" y="350.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Clientes</text><path d="M30 62h43.750L57.25 130h-49.25z" fill="#d9574d"/><path d="M8 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M73.75 62h43.750L106.5 130h-49.25z" fill="#fff"/><path d="M57.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M117.5 62h43.750L155.75 130h-49.25z" fill="#d9574d"/><path d="M106.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M161.25 62h43.750L205 130h-49.25z" fill="#fff"/><path d="M155.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M205 62h43.750L254.25 130h-49.25z" fill="#d9574d"/><path d="M205 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M248.75 62h43.750L303.5 130h-49.25z" fill="#fff"/><path d="M254.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M292.5 62h43.750L352.75 130h-49.25z" fill="#d9574d"/><path d="M303.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M336.25 62h43.750L402 130h-49.25z" fill="#fff"/><path d="M352.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M30 62h350l22 68H8z" fill="url(#awning)"/><rect x="95" y="0" width="220" height="50" rx="5" fill="#fff"/><rect x="112" y="50" width="11" height="12" fill="#858b94"/><rect x="287" y="50" width="11" height="12" fill="#858b94"/><text x="205" y="36" font-size="32" font-weight="700" text-anchor="middle" fill="#2f333b">Su negocio</text></g><g transform="translate(476 118) scale(1)"><path d="M-84 66a44 44 0 0 1-6-87A62 62 0 0 1 22-58 50 50 0 0 1 92-14 41 41 0 0 1 84 66z" fill="#f6dcd9" stroke="#c98a86" stroke-width="1.5"/><text x="0" y="14" font-size="34" font-weight="700" text-anchor="middle" fill="#2f333b">Internet</text></g><g transform="translate(414.0 263.6) scale(0.8)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(538.0 263.6) scale(0.8)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(476 258.032) scale(0.8480000000000001)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25 36h50a3 3 0 0 1 3 3v25h-56V39a3 3 0 0 1 3-3z" fill="url(#glass)"/><ellipse cx="0" cy="50" rx="4.5" ry="4.5" fill="#e5392f"/></g></svg>
+<svg class="narrow" viewBox="0 10 502 334" role="img" aria-label="Con programas en la web, las ventas y los clientes van y vienen entre su negocio e Internet, donde hay ladrones al acecho"><rect x="0" y="336" width="502" height="5" fill="#8d4a4c"/><path d="M288 146H360" fill="none" stroke="#ff9d94" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><path d="M288 178H366" fill="none" stroke="#ff9d94" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><g class="sent"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="received"><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#15181d" opacity=".35" transform="translate(1 2)"/><rect x="-13" y="-17" width="26" height="34" rx="3" fill="#fff"/><path d="M-7-9H7M-7-2H7" fill="none" stroke="#9aa1ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 7H7" fill="none" stroke="#e5392f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 13) scale(.72)"><rect x="20" y="124" width="370" height="326" fill="url(#steel)" stroke="#6b7079" stroke-width="1.5"/><rect x="44" y="172" width="322" height="248" fill="url(#wall)"/><rect x="44" y="396" width="322" height="8" fill="url(#top-edge)"/><rect x="44" y="404" width="322" height="16" fill="url(#lane)"/><rect x="182" y="374" width="46" height="16" fill="url(#steel)"/><rect x="148" y="388" width="114" height="10" rx="5" fill="url(#dark)"/><rect x="54" y="168" width="302" height="212" rx="9" fill="url(#dark)"/><rect x="62" y="176" width="286" height="196" fill="#fff"/><rect x="62" y="176" width="286" height="64" fill="#b3403a"/><path d="M72 196v-9a5 5 0 0 1 5-5h84a5 5 0 0 1 5 5v9z" fill="#f6dcd9"/><rect x="80" y="187" width="44" height="5" rx="2.5" fill="#c98a86"/><ellipse cx="306" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><ellipse cx="320" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><ellipse cx="334" cy="187" rx="4.5" ry="4.5" fill="#f6dcd9"/><rect x="69" y="199" width="272" height="35" rx="17" fill="#fff"/><text x="205" y="225" font-size="26" font-weight="700" text-anchor="middle" fill="#2f333b">www.suprograma…</text><rect x="72" y="248" width="266" height="56" fill="#f1f2f4"/><rect x="72" y="248" width="7" height="56" fill="#d9574d"/><g transform="translate(90 258) scale(1.5)"><path d="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2zM3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.500 6 2 4.500 3.500 3 2v20z" fill="#2f333b"/></g><text x="138" y="288.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Ventas</text><rect x="72" y="310" width="266" height="56" fill="#f1f2f4"/><rect x="72" y="310" width="7" height="56" fill="#d9574d"/><g transform="translate(90 320) scale(1.5)"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm0 2c-2.670 0-8 1.340-8 4v2h16v-2c0-2.660-5.330-4-8-4z" fill="#2f333b"/></g><text x="138" y="350.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Clientes</text><path d="M30 62h43.750L57.25 130h-49.25z" fill="#d9574d"/><path d="M8 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M73.75 62h43.750L106.5 130h-49.25z" fill="#fff"/><path d="M57.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M117.5 62h43.750L155.75 130h-49.25z" fill="#d9574d"/><path d="M106.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M161.25 62h43.750L205 130h-49.25z" fill="#fff"/><path d="M155.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M205 62h43.750L254.25 130h-49.25z" fill="#d9574d"/><path d="M205 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M248.75 62h43.750L303.5 130h-49.25z" fill="#fff"/><path d="M254.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M292.5 62h43.750L352.75 130h-49.25z" fill="#d9574d"/><path d="M303.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#b3403a"/><path d="M336.25 62h43.750L402 130h-49.25z" fill="#fff"/><path d="M352.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M30 62h350l22 68H8z" fill="url(#awning)"/><rect x="95" y="0" width="220" height="50" rx="5" fill="#fff"/><rect x="112" y="50" width="11" height="12" fill="#858b94"/><rect x="287" y="50" width="11" height="12" fill="#858b94"/><text x="205" y="36" font-size="32" font-weight="700" text-anchor="middle" fill="#2f333b">Su negocio</text></g><g transform="translate(418 138) scale(0.62)"><path d="M-84 66a44 44 0 0 1-6-87A62 62 0 0 1 22-58 50 50 0 0 1 92-14 41 41 0 0 1 84 66z" fill="#f6dcd9" stroke="#c98a86" stroke-width="1.5"/><text x="0" y="14" font-size="34" font-weight="700" text-anchor="middle" fill="#2f333b">Internet</text></g><g transform="translate(369.5 298.2) scale(0.6)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(462.5 298.2) scale(0.6)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(416 294.024) scale(0.636)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25 36h50a3 3 0 0 1 3 3v25h-56V39a3 3 0 0 1 3-3z" fill="url(#glass)"/><ellipse cx="0" cy="50" rx="4.5" ry="4.5" fill="#e5392f"/></g></svg>
+
+      <label for="flow-pause" title="Pausar o seguir"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></label>
+    </figure>
+    <div class="stack">
+      <h3 class="promise">Gestologic guarda sus ventas en el disco de su computadora, no en Internet.</h3>
+      <p class="lead">Gestologic se diseñó para que sus ventas, compras, productos, clientes y proveedores <em>estén siempre en su poder y bajo su control</em>.</p>
+      <ul class="reasons">
+        <li><h3>Usted decide cómo se cuidan sus datos</h3><p>Sólo entran los empleados que usted autorice, desde las computadoras de su local. Cada uno hace lo que usted le permita.</p></li>
+        <li><h3>Usted dispone libremente de sus datos</h3><p>Mientras acceda a Gestologic, puede consultar, facturar, imprimir y exportar todo lo que necesite.</p></li>
+        <li><h3>Usted guarda su copia de seguridad donde prefiera</h3><p>La copia ya sale encriptada: puede guardarla en un pendrive o subirla a su espacio privado en Internet, y aprovechar lo mejor de los dos mundos: privacidad y disponibilidad.</p></li>
+      </ul>
+    </div>
+    <figure class="flow">
+      <figcaption><svg class="ok-sign" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#2e7d32"/><path d="M18 33l10 10 19-21" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Con Gestologic</figcaption>
+      <svg class="wide" viewBox="0 30 604 292" role="img" aria-label="Dibujo de un local con un candado. Adentro hay una computadora con Gestologic, donde se guardan las ventas y los clientes. Afuera, detrás de una barrera, están Internet y tres ladrones."><rect x="0" y="314" width="604" height="5" fill="#858b94"/><path d="M334 136H372" fill="none" stroke="#aab1bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><path d="M334 180H382" fill="none" stroke="#aab1bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><rect x="303" y="98" width="18" height="216" rx="4" fill="#15181d" opacity=".4" transform="translate(2 3)"/><rect x="303" y="98" width="18" height="216" rx="4" fill="#fbb200"/><path d="M303 112l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 136l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 160l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 184l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 208l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 232l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 256l18-12v12l-18 12z" fill="#2f333b"/><path d="M303 280l18-12v12l-18 12z" fill="#2f333b"/><g transform="translate(2 44) scale(.6)"><rect x="20" y="124" width="370" height="326" fill="url(#steel)" stroke="#6b7079" stroke-width="1.5"/><rect x="44" y="172" width="322" height="248" fill="url(#wall)"/><rect x="44" y="396" width="322" height="8" fill="url(#top-edge)"/><rect x="44" y="404" width="322" height="16" fill="url(#lane)"/><rect x="182" y="374" width="46" height="16" fill="url(#steel)"/><rect x="148" y="388" width="114" height="10" rx="5" fill="url(#dark)"/><rect x="54" y="168" width="302" height="212" rx="9" fill="url(#dark)"/><rect x="62" y="176" width="286" height="196" fill="#fff"/><rect x="62" y="176" width="286" height="196" fill="#8d96a3"/><rect x="62" y="355" width="286" height="17" fill="#23272e"/><rect x="68" y="358" width="11" height="11" rx="2" fill="#fbb200"/><rect x="85" y="358" width="11" height="11" rx="2" fill="#858b94"/><rect x="102" y="358" width="11" height="11" rx="2" fill="#858b94"/><rect x="66" y="180" width="278" height="172" rx="3" fill="#fff"/><path d="M69 180h272a3 3 0 0 1 3 3v19H66v-19a3 3 0 0 1 3-3z" fill="#2f333b"/><path d="M284 194h11M302 186h10v10h-10zM322 186l10 10M332 186l-10 10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><image href="/images/wordmark_hu_68a9b321ef75f8a3.webp" x="97" y="205" width="216" height="42"/><rect x="72" y="251" width="266" height="44" fill="#f1f2f4"/><rect x="72" y="251" width="7" height="44" fill="#fbb200"/><g transform="translate(90 255) scale(1.5)"><path d="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2zM3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.500 6 2 4.500 3.500 3 2v20z" fill="#2f333b"/></g><text x="138" y="285.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Ventas</text><rect x="72" y="301" width="266" height="44" fill="#f1f2f4"/><rect x="72" y="301" width="7" height="44" fill="#fbb200"/><g transform="translate(90 305) scale(1.5)"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm0 2c-2.670 0-8 1.340-8 4v2h16v-2c0-2.660-5.330-4-8-4z" fill="#2f333b"/></g><text x="138" y="335.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Clientes</text><path d="M30 62h43.750L57.25 130h-49.25z" fill="#fbb200"/><path d="M8 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M73.75 62h43.750L106.5 130h-49.25z" fill="#fff"/><path d="M57.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M117.5 62h43.750L155.75 130h-49.25z" fill="#fbb200"/><path d="M106.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M161.25 62h43.750L205 130h-49.25z" fill="#fff"/><path d="M155.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M205 62h43.750L254.25 130h-49.25z" fill="#fbb200"/><path d="M205 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M248.75 62h43.750L303.5 130h-49.25z" fill="#fff"/><path d="M254.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M292.5 62h43.750L352.75 130h-49.25z" fill="#fbb200"/><path d="M303.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M336.25 62h43.750L402 130h-49.25z" fill="#fff"/><path d="M352.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M30 62h350l22 68H8z" fill="url(#awning)"/><rect x="95" y="0" width="220" height="50" rx="5" fill="#fff"/><rect x="112" y="50" width="11" height="12" fill="#858b94"/><rect x="287" y="50" width="11" height="12" fill="#858b94"/><text x="205" y="36" font-size="32" font-weight="700" text-anchor="middle" fill="#2f333b">Su negocio</text></g><g transform="translate(476 118) scale(1)"><path d="M-84 66a44 44 0 0 1-6-87A62 62 0 0 1 22-58 50 50 0 0 1 92-14 41 41 0 0 1 84 66z" fill="url(#wall)" stroke="#858b94" stroke-width="1.5"/><text x="0" y="14" font-size="34" font-weight="700" text-anchor="middle" fill="#2f333b">Internet</text></g><g transform="translate(414.0 263.6) scale(0.8)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(538.0 263.6) scale(0.8)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(476 258.032) scale(0.8480000000000001)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25 36h50a3 3 0 0 1 3 3v25h-56V39a3 3 0 0 1 3-3z" fill="url(#glass)"/><ellipse cx="0" cy="50" rx="4.5" ry="4.5" fill="#e5392f"/></g><g transform="translate(236 256) scale(.62)"><ellipse cx="0" cy="92" rx="62" ry="8" fill="#15181d" opacity=".45"/><path d="M-27 22V-8a27 27 0 0 1 54 0v30" fill="none" stroke="#c3c8cf" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 18V-9A31 31 0 0 1-8-38" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><rect x="-50" y="18" width="100" height="74" rx="11" fill="url(#amber)"/><path d="M-41 20h82" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><ellipse cx="0" cy="48" rx="11" ry="11" fill="#2f333b"/><path d="M-5 52H5l4 25H-9z" fill="#2f333b"/></g></svg>
+<svg class="narrow" viewBox="0 10 502 334" role="img" aria-label="Dibujo de un local con un candado. Adentro hay una computadora con Gestologic, donde se guardan las ventas y los clientes. Afuera, detrás de una barrera, están Internet y tres ladrones."><rect x="0" y="336" width="502" height="5" fill="#858b94"/><path d="M346 146H360" fill="none" stroke="#aab1bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><path d="M346 178H366" fill="none" stroke="#aab1bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><rect x="321" y="106" width="18" height="230" rx="4" fill="#15181d" opacity=".4" transform="translate(2 3)"/><rect x="321" y="106" width="18" height="230" rx="4" fill="#fbb200"/><path d="M321 120l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 144l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 168l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 192l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 216l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 240l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 264l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 288l18-12v12l-18 12z" fill="#2f333b"/><path d="M321 312l18-12v12l-18 12z" fill="#2f333b"/><g transform="translate(0 13) scale(.72)"><rect x="20" y="124" width="370" height="326" fill="url(#steel)" stroke="#6b7079" stroke-width="1.5"/><rect x="44" y="172" width="322" height="248" fill="url(#wall)"/><rect x="44" y="396" width="322" height="8" fill="url(#top-edge)"/><rect x="44" y="404" width="322" height="16" fill="url(#lane)"/><rect x="182" y="374" width="46" height="16" fill="url(#steel)"/><rect x="148" y="388" width="114" height="10" rx="5" fill="url(#dark)"/><rect x="54" y="168" width="302" height="212" rx="9" fill="url(#dark)"/><rect x="62" y="176" width="286" height="196" fill="#fff"/><rect x="62" y="176" width="286" height="196" fill="#8d96a3"/><rect x="62" y="355" width="286" height="17" fill="#23272e"/><rect x="68" y="358" width="11" height="11" rx="2" fill="#fbb200"/><rect x="85" y="358" width="11" height="11" rx="2" fill="#858b94"/><rect x="102" y="358" width="11" height="11" rx="2" fill="#858b94"/><rect x="66" y="180" width="278" height="172" rx="3" fill="#fff"/><path d="M69 180h272a3 3 0 0 1 3 3v19H66v-19a3 3 0 0 1 3-3z" fill="#2f333b"/><path d="M284 194h11M302 186h10v10h-10zM322 186l10 10M332 186l-10 10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><image href="/images/wordmark_hu_68a9b321ef75f8a3.webp" x="97" y="205" width="216" height="42"/><rect x="72" y="251" width="266" height="44" fill="#f1f2f4"/><rect x="72" y="251" width="7" height="44" fill="#fbb200"/><g transform="translate(90 255) scale(1.5)"><path d="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2zM3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.500 6 2 4.500 3.500 3 2v20z" fill="#2f333b"/></g><text x="138" y="285.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Ventas</text><rect x="72" y="301" width="266" height="44" fill="#f1f2f4"/><rect x="72" y="301" width="7" height="44" fill="#fbb200"/><g transform="translate(90 305) scale(1.5)"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm0 2c-2.670 0-8 1.340-8 4v2h16v-2c0-2.660-5.330-4-8-4z" fill="#2f333b"/></g><text x="138" y="335.0" font-size="34" font-weight="700" text-anchor="start" fill="#2f333b">Clientes</text><path d="M30 62h43.750L57.25 130h-49.25z" fill="#fbb200"/><path d="M8 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M73.75 62h43.750L106.5 130h-49.25z" fill="#fff"/><path d="M57.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M117.5 62h43.750L155.75 130h-49.25z" fill="#fbb200"/><path d="M106.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M161.25 62h43.750L205 130h-49.25z" fill="#fff"/><path d="M155.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M205 62h43.750L254.25 130h-49.25z" fill="#fbb200"/><path d="M205 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M248.75 62h43.750L303.5 130h-49.25z" fill="#fff"/><path d="M254.25 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M292.5 62h43.750L352.75 130h-49.25z" fill="#fbb200"/><path d="M303.5 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e5a200"/><path d="M336.25 62h43.750L402 130h-49.25z" fill="#fff"/><path d="M352.75 130h49.25a24.625 20 0 0 1-49.25 0z" fill="#e3e5e8"/><path d="M30 62h350l22 68H8z" fill="url(#awning)"/><rect x="95" y="0" width="220" height="50" rx="5" fill="#fff"/><rect x="112" y="50" width="11" height="12" fill="#858b94"/><rect x="287" y="50" width="11" height="12" fill="#858b94"/><text x="205" y="36" font-size="32" font-weight="700" text-anchor="middle" fill="#2f333b">Su negocio</text></g><g transform="translate(418 138) scale(0.62)"><path d="M-84 66a44 44 0 0 1-6-87A62 62 0 0 1 22-58 50 50 0 0 1 92-14 41 41 0 0 1 84 66z" fill="url(#wall)" stroke="#858b94" stroke-width="1.5"/><text x="0" y="14" font-size="34" font-weight="700" text-anchor="middle" fill="#2f333b">Internet</text></g><g transform="translate(369.5 298.2) scale(0.6)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(462.5 298.2) scale(0.6)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(416 294.024) scale(0.636)"><path d="M-42 64c0-32 14-42 42-42s42 10 42 42z" fill="url(#dark)"/><path d="M-27 28C-38-42 38-42 27 28 13 38-13 38-27 28z" fill="url(#dark)"/><path d="M-17-7C-15-21 15-21 17-7 19 14 10 24 0 24S-19 14-17-7z" fill="#101216"/><path d="M-10 1h6M10 1h-6" fill="none" stroke="#c9ced5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25 36h50a3 3 0 0 1 3 3v25h-56V39a3 3 0 0 1 3-3z" fill="url(#glass)"/><ellipse cx="0" cy="50" rx="4.5" ry="4.5" fill="#e5392f"/></g><g transform="translate(284 278) scale(.62)"><ellipse cx="0" cy="92" rx="62" ry="8" fill="#15181d" opacity=".45"/><path d="M-27 22V-8a27 27 0 0 1 54 0v30" fill="none" stroke="#c3c8cf" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 18V-9A31 31 0 0 1-8-38" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><rect x="-50" y="18" width="100" height="74" rx="11" fill="url(#amber)"/><path d="M-41 20h82" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><ellipse cx="0" cy="48" rx="11" ry="11" fill="#2f333b"/><path d="M-5 52H5l4 25H-9z" fill="#2f333b"/></g></svg>
+
+      <p>Sus ventas quedan en su computadora.</p>
+    </figure>
+  </div>
+</section>
+<section class="section evolution" data-section="evolucion">
+  <div class="wrap evolution-grid">
+    <div class="stack">
+      <h2>De Gestologic 1 a Gestologic 2, un salto que llevó años</h2>
+      <p class="lead">Gestologic 1 demostró la viabilidad tecnológica de este proyecto de software y Gestologic 2 viene a ratificarlo con más del doble de funciones que la primera versión.</p>
+      <p class="evolution-effort">Detrás de Gestologic 2 hay más de tres años de trabajo.</p>
+      <p class="evolution-maker">Gestologic lo hace Juan Agustín Coutinho, ingeniero en computación, con ocho años de experiencia como programador en grandes empresas de tecnología.<br><a href="/about-me/">Conocer a quien hace Gestologic</a></p>
+      <a class="button button-main button-star" href="/features.html">Ver todo lo que hace Gestologic</a>
+    </div>
+    <figure class="evolution-figure">
+      <figcaption class="evolution-builds">
+        <span class="at-1"><strong>Gestologic 1</strong> 16 funciones</span>
+        <span class="at-4"><strong>Gestologic 2</strong> 35 funciones</span>
+      </figcaption>
+      <svg viewBox="0 0 700 250" aria-hidden="true">
+        <g class="build build-1">
+          <g class="row">
+            <rect class="from-left" x="150" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="175" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="200" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="225" y="211" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="138" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="163" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="188" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="213" y="186" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="150" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="175" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="200" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="225" y="161" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="138" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="163" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="188" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="213" y="136" width="22" height="22" rx="2"/>
+          </g>
+        </g>
+        <g class="build build-2">
+          <g class="row">
+            <rect class="from-left" x="546" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="571" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="596" y="211" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="621" y="211" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="534" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="559" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="584" y="186" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="609" y="186" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="546" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="571" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="596" y="161" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="621" y="161" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="534" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="559" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="584" y="136" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="609" y="136" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="546" y="111" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="571" y="111" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="596" y="111" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="621" y="111" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="534" y="86" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="559" y="86" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="584" y="86" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="609" y="86" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="546" y="61" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="571" y="61" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="596" y="61" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="621" y="61" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="534" y="36" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="559" y="36" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="584" y="36" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="609" y="36" width="22" height="22" rx="2"/>
+          </g>
+          <g class="row">
+            <rect class="from-left" x="546" y="11" width="22" height="22" rx="2"/>
+            <rect class="from-left" x="571" y="11" width="22" height="22" rx="2"/>
+            <rect class="from-right" x="596" y="11" width="22" height="22" rx="2"/>
+          </g>
+        </g>
+        <rect class="ruler" x="0" y="240" width="700" height="3"/>
+        <rect class="ruler-progress" x="0" y="240" width="700" height="3"/>
+        <rect class="tick" x="59" y="237" width="2" height="9"/>
+        <rect class="tick" x="191" y="237" width="2" height="9"/>
+        <rect class="tick" x="323" y="237" width="2" height="9"/>
+        <rect class="tick" x="455" y="237" width="2" height="9"/>
+        <rect class="tick" x="587" y="237" width="2" height="9"/>
+      </svg>
+      <ol class="evolution-steps">
+        <li class="at-0"><strong>2023</strong> Empieza el programa</li>
+        <li class="at-1"><strong>2024</strong> Sale Gestologic 1</li>
+        <li class="at-4"><strong>2027</strong> Salida estimada de Gestologic 2</li>
+      </ol>
+    </figure>
+  </div>
+</section>
+
+
+<section class="section section-soft contact" id="contact" data-section="contacto">
+  <div class="wrap">
+    <div class="stack">
+      <h2>¿Le avisamos cuando salga Gestologic 2?</h2>
+      <p class="lead">Déjenos su email y le avisamos cuando Gestologic 2 esté disponible.</p>
+      <p class="contact-ask">Cuéntenos también cómo lleva hoy su negocio y qué le gustaría resolver: nos ayuda a mejorar Gestologic.</p>
+    </div>
+    <div class="form-panel">
+      <p class="usage">Usamos su email y su nombre sólo para avisarle y responderle, y sus comentarios, para mejorar Gestologic. El formulario es de Google. <a href="/privacy-policy.html">Política de privacidad</a></p>
+      <details data-event="contacto_formulario">
+        <summary class="button button-main"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span class="when-closed">Dejar su email</span><span class="when-open">Cerrar el formulario</span></summary>
+        <div id="aviso">
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfOE2gymF-5pCgucZy-AzQBsXH3SzFY2E9pmwcb-mwMlBAGtA/viewform?embedded=true" title="Formulario de contacto: email, nombre y comentario" loading="lazy"></iframe>
+          <p>¿No ve el formulario? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOE2gymF-5pCgucZy-AzQBsXH3SzFY2E9pmwcb-mwMlBAGtA/viewform" target="_blank" rel="noopener">Abrir el formulario en otra pestaña</a></p>
+        </div>
+      </details>
+    </div>
+    <div class="stack">
+      <p><strong>¿Prefiere escribirnos?</strong></p>
+      <div class="actions">
+        <a class="button" href="mailto:cou@gestologic.com.ar" data-event="contacto_correo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>cou@gestologic.com.ar</a>
+        <a class="button" href="https://www.instagram.com/gestologic" data-event="contacto_instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z"/></svg>Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script defer src="/js/printer.min.b7bb62760828e8bc66a09e65a7ec504a768ecdaaa2ef395f94d028842051893e.js" integrity="sha256-t7tidggo6LxmoJ5lp&#43;xQSnaOzaqi7zlflNAohCBRiT4="></script>
+<script defer src="/js/player.min.cfaf5cf3706ee02d8a2cf8b375691adcfe9f748f866100fee20a7f6c735a9246.js" integrity="sha256-z69c83Bu4C2KLPizdWka3P6fdI&#43;GYQD&#43;4gp/bHNakkY="></script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/images/logo_hu_f80086911c6c9629.webp" width="460" height="74" alt="Gestologic" loading="lazy">
+        <p>Software de gestión de ventas para comercios físicos.</p>
+        <p>Hecho en Corrientes, Argentina, por <a href="/about-me/">Juan Agustín Coutinho</a>, ingeniero en computación.</p>
+      </div>
+      <div>
+        <h2>El programa</h2>
+        <ul>
+  <li><a href="/features.html">Funciones</a></li>
+  <li><a href="/subscriptions.html">Precios</a></li>
+</ul>
+
+      </div>
+      <div>
+        <h2>Gestologic</h2>
+        <ul>
+  <li><a href="/about.html">Quiénes somos</a></li>
+  <li><a href="/about-me/">El autor</a></li>
+  <li><a href="/support.html">Soporte</a></li>
+</ul>
+
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:cou@gestologic.com.ar" data-event="contacto_correo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>cou@gestologic.com.ar</a></li>
+          <li><a href="https://www.instagram.com/gestologic" data-event="contacto_instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z"/></svg>Instagram</a></li>
+          <li><a href="https://www.youtube.com/@Gestologic" data-event="contacto_youtube"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Gestologic © Juan Agustín Coutinho</strong><br>Gestologic es una marca registrada.</p>
+      <ul>
+  <li><a href="/privacy-policy.html">Política de privacidad</a></li>
+  <li><a href="/legal-notice.html">Aviso legal</a></li>
+  <li><a href="/terms-and-conditions.html">Términos y condiciones</a></li>
+</ul>
+
+      <p class="notice">Medimos las visitas y el uso de esta web con Google Analytics.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
 </html>
